@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T22:35:53Z",
+  "generatedAt": "2026-11-29T03:13:39Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-11-28T22:35:48Z",
+      "checkedAt": "2026-11-29T03:13:04Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-11-28T22:35:48Z",
+      "checkedAt": "2026-11-29T03:13:04Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 42370,
+      "count": 42409,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-11-28T22:35:50Z",
+      "checkedAt": "2026-11-29T03:13:05Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-11-28T22:35:50Z",
+      "checkedAt": "2026-11-29T03:13:05Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-11-28T22:35:50Z",
+      "checkedAt": "2026-11-29T03:13:05Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -60,8 +60,19 @@
       "confidence": 99,
       "source": "Google Safe Browsing public test host",
       "firstSeen": "2026-06-26",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
+    },
+    {
+      "domain": "www.roblox.com.et",
+      "url": "https://www.roblox.com.et/users/9148280994/profile",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-05-26T17:09:50+00:00",
+      "lastSeen": "2026-11-29",
+      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "aktualizacja-gov.com",
@@ -2504,17 +2515,6 @@
       "firstSeen": "2026-11-27T00:27:16+00:00",
       "lastSeen": "2026-11-27T00:31:50+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "www.roblox.com.et",
-      "url": "https://www.roblox.com.et/games/98487757108234/The-Great-Build?privateServerLinkCode=46146452700168845982477790984129",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-05-26T17:09:50+00:00",
-      "lastSeen": "2026-11-27",
-      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "allegrolokalnie.pl-oferta842165.cfd",
@@ -10024,10 +10024,10 @@
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9563190)",
+      "source": "PhishTank public verified feed",
       "firstSeen": "2026-11-22T03:21:22+00:00",
       "lastSeen": "2026-11-22T03:31:47+00:00",
-      "note": "Imported automatically from PhishTank verified-online feed."
+      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "sklsckkslkss.weebly.com",
