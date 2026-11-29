@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T03:13:39Z",
+  "generatedAt": "2026-11-29T12:01:39Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-11-29T03:13:04Z",
+      "checkedAt": "2026-11-29T12:01:23Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-11-29T03:13:04Z",
+      "checkedAt": "2026-11-29T12:01:23Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 42409,
+      "count": 42374,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-11-29T03:13:05Z",
+      "checkedAt": "2026-11-29T12:01:24Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-11-29T03:13:05Z",
+      "checkedAt": "2026-11-29T12:01:24Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-11-29T03:13:05Z",
+      "checkedAt": "2026-11-29T12:01:25Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -2705,12 +2705,12 @@
     },
     {
       "domain": "ram5783278.pro",
-      "url": "https://ram5783278.pro/index.php",
+      "url": "https://ram5783278.pro/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-26T21:58:58+00:00",
+      "firstSeen": "2026-11-26T21:59:08+00:00",
       "lastSeen": "2026-11-26T22:02:10+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -41623,12 +41623,12 @@
     },
     {
       "domain": "bronzewindow.live",
-      "url": "https://bronzewindow.live/",
+      "url": "https://bronzewindow.live",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-10-29T18:25:11+00:00",
+      "firstSeen": "2026-10-29T18:25:35+00:00",
       "lastSeen": "2026-10-29T18:31:33+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -206985,6 +206985,17 @@
       "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
+      "domain": "falselection.shop",
+      "url": "https://falselection.shop/1C06072qc83zmjs-7na7wo07ps0gn2m000012n9c1",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-07-08T20:31:44+00:00",
+      "lastSeen": "2026-07-09T01:52:27+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "netatendimento.com",
       "url": "https://netatendimento.com/",
       "type": "phishing",
@@ -208314,17 +208325,6 @@
       "firstSeen": "2026-07-07T21:08:28+00:00",
       "lastSeen": "2026-07-07T22:12:51+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "falselection.shop",
-      "url": "https://falselection.shop/1C06072qc83j571-298bhn07ps0gh2m0000100001",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-07-07T21:03:38+00:00",
-      "lastSeen": "2026-07-07T22:12:51+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "allegro.9182837428923712673281.lat",
