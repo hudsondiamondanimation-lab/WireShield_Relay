@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T20:24:19Z",
+  "generatedAt": "2026-11-30T02:04:48Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-11-29T20:24:15Z",
+      "checkedAt": "2026-11-30T02:04:42Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-11-29T20:24:15Z",
+      "checkedAt": "2026-11-30T02:04:42Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 42339,
+      "count": 42296,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-11-29T20:24:17Z",
+      "checkedAt": "2026-11-30T02:04:43Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-11-29T20:24:17Z",
+      "checkedAt": "2026-11-30T02:04:44Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-11-29T20:24:17Z",
+      "checkedAt": "2026-11-30T02:04:45Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -60,18 +60,18 @@
       "confidence": 99,
       "source": "Google Safe Browsing public test host",
       "firstSeen": "2026-06-26",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
     },
     {
       "domain": "www.roblox.com.et",
-      "url": "https://www.roblox.com.et/users/1140194502/profile",
+      "url": "https://www.roblox.com.et/users/1371426575/profile",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "OpenPhish community feed",
       "firstSeen": "2026-05-26T17:09:50+00:00",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "note": "Imported automatically from OpenPhish community feed."
     },
     {
@@ -31128,6 +31128,17 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
+      "domain": "thalumni.org",
+      "url": "https://thalumni.org/huhu/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-11-07T01:19:38+00:00",
+      "lastSeen": "2026-11-07T01:21:37+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "allegrolokalnie.pl-smart236784.sbs",
       "url": "http://allegrolokalnie.pl-smart236784.sbs",
       "type": "phishing",
@@ -32027,17 +32038,6 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-11-06T05:10:19+00:00",
       "lastSeen": "2026-11-06T10:51:35+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "thalumni.org",
-      "url": "https://thalumni.org/.kh/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-05T23:54:52+00:00",
-      "lastSeen": "2026-11-06T10:41:45+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -153515,7 +153515,7 @@
     },
     {
       "domain": "sp11ct-vasrel-biz8-cormix-jalven.pages.dev",
-      "url": "https://sp11ct-vasrel-biz8-cormix-jalven.pages.dev/",
+      "url": "http://sp11ct-vasrel-biz8-cormix-jalven.pages.dev/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
@@ -228369,6 +228369,17 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
+      "domain": "ecsite024.top",
+      "url": "https://ecsite024.top",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-06-29T03:06:22+00:00",
+      "lastSeen": "2026-06-29T03:32:47+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "taxopngj.sbs",
       "url": "http://taxopngj.sbs",
       "type": "phishing",
@@ -230246,17 +230257,6 @@
       "confidence": 95,
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-06-28T17:27:23+00:00",
-      "lastSeen": "2026-06-28T17:52:26+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "ecsite024.top",
-      "url": "https://ecsite024.top/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-06-28T17:25:12+00:00",
       "lastSeen": "2026-06-28T17:52:26+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
