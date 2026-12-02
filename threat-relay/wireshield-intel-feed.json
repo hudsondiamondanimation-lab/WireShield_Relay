@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T16:10:03Z",
+  "generatedAt": "2026-12-02T13:50:02Z",
   "description": "WireShield trusted-intelligence relay for scams, hacks, exploited vulnerabilities, breaches, malware, data brokers, and unwanted software.",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-01T16:09:57Z",
+      "checkedAt": "2026-12-02T13:49:58Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -18,16 +18,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-01T16:09:57Z",
+      "checkedAt": "2026-12-02T13:49:58Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 42174,
-      "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-01T16:09:58Z",
+      "count": 42144,
+      "url": "https://data.phishtank.com/data/online-valid.json",
+      "checkedAt": "2026-12-02T13:49:59Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -36,7 +36,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-01T16:09:59Z",
+      "checkedAt": "2026-12-02T13:49:59Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -45,7 +45,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-01T16:10:00Z",
+      "checkedAt": "2026-12-02T13:50:00Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     },
     {
@@ -54,7 +54,7 @@
       "status": "failed",
       "count": 0,
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "checkedAt": "2026-12-01T16:10:00Z",
+      "checkedAt": "2026-12-02T13:50:00Z",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -63,7 +63,7 @@
       "status": "ok",
       "count": 1,
       "url": "https://www.cisa.gov/news.xml",
-      "checkedAt": "2026-12-01T16:10:00Z",
+      "checkedAt": "2026-12-02T13:50:00Z",
       "note": "RSS/news items imported."
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "count": 15,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "checkedAt": "2026-12-01T16:10:00Z",
+      "checkedAt": "2026-12-02T13:50:00Z",
       "note": "Recent exploited vulnerabilities imported."
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
-      "checkedAt": "2026-12-01T16:10:02Z",
+      "checkedAt": "2026-12-02T13:50:02Z",
       "note": "Recent critical CVEs imported."
     },
     {
@@ -90,7 +90,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "checkedAt": "2026-12-01T16:10:03Z",
+      "checkedAt": "2026-12-02T13:50:02Z",
       "note": "Recent breach catalog items imported."
     },
     {
@@ -99,7 +99,7 @@
       "status": "ok",
       "count": 3,
       "url": "local",
-      "checkedAt": "2026-12-01T16:10:03Z",
+      "checkedAt": "2026-12-02T13:50:02Z",
       "note": "Data broker, bloatware, and scam safety guidance added."
     }
   ],
@@ -109,7 +109,7 @@
       "type": "source-status",
       "source": "FTC consumer alerts",
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -337,6 +337,24 @@
       "note": "A path traversal vulnerability was identified in Samba when processing client pipe names connecting to Unix domain sockets within a private directory. Samba typically uses this mechanism to connect SMB clients to remote procedure call (RPC) services like SAMR LSA or SPOOLSS, which Samba initiates on demand. However, due to inadequate sanitization of incoming client pipe names, allowing a client to send a pipe name containing Unix directory traversal characters (../). This could result in SMB cli"
     },
     {
+      "title": "BreachForums (2026)",
+      "type": "data breach",
+      "source": "Have I Been Pwned breach catalog",
+      "url": "https://haveibeenpwned.com/api/v3/breaches",
+      "published": "2026-12-02T06:50:23Z",
+      "affectedAccounts": 711462,
+      "note": "In December 2026, <a href=\"https://x.com/darkwebinformer/status/2127793739280076808\" target=\"_blank\" rel=\"noopener\">a recent incarnation of the BreachForums hacking forum was breached by a rival forum and its data published publicly</a>. The data included 711k unique email addresses belonging to both registered users and individuals whose data appeared in forum posts and private messages. Registered user records also included usernames and Argon2 password hashes."
+    },
+    {
+      "title": "ARTE",
+      "type": "data breach",
+      "source": "Have I Been Pwned breach catalog",
+      "url": "https://haveibeenpwned.com/api/v3/breaches",
+      "published": "2026-12-02T05:03:09Z",
+      "affectedAccounts": 576724,
+      "note": "In November 2026, <a href=\"https://frenchbreaches.com/alertes/arte-tv-fuite-donnees-membres-inscrits-emails-comptes-mwci00v7k0eq5jt966i\" target=\"_blank\" rel=\"noopener\">data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum</a>. The data included 577k unique email addresses, with approximately 20% of the addresses appearing alongside the owner's name. <a href=\"https://faq.arte.tv/hc/en-gb/articles/31899590576924-Cyberattack-information-as"
+    },
+    {
       "title": "Decathlon",
       "type": "data breach",
       "source": "Have I Been Pwned breach catalog",
@@ -361,7 +379,7 @@
       "url": "https://haveibeenpwned.com/api/v3/breaches",
       "published": "2026-11-20T19:17:16Z",
       "affectedAccounts": 724323,
-      "note": "In November 2026, an unauthorised party claimed to have obtained data from the music distributor for independent artists, Too Lost. The data contained 724k unique email addresses belonging to artists, their collaborators and fans. Some records also contained bcrypt password hashes, while a small subset included partial credit card data (last 4 digits and card type), identity verification information (in some cases, passport, driver's licence or national ID numbers), and payouts made to artists. "
+      "note": "In November 2026, an unauthorised party claimed to have obtained data from the music distributor for independent artists, Too Lost. The data contained 724k unique email addresses belonging to artists, their collaborators and fans. Some records also contained bcrypt password hashes, while a small subset included partial credit card data (last 4 digits and card type), identity verification information (including dates of birth and, in some cases, passport, driver's licence or national ID numbers),"
     },
     {
       "title": "Careers360",
@@ -427,29 +445,11 @@
       "note": "In September 2024, the French national pension fund <a href=\"https://www.tf1info.fr/justice-faits-divers/l-assurance-retraite-s-est-fait-voler-les-donnees-de-pres-de-370-000-personnes-2319431.html\" target=\"_blank\" rel=\"noopener\">Assurance Retraite suffered a data breach affecting approximately 370k assistance beneficiaries</a>. The data included 70k unique email addresses along with names, dates of birth, physical addresses, phone numbers, income levels, marital statuses, French social security "
     },
     {
-      "title": "Gîtes de France",
-      "type": "data breach",
-      "source": "Have I Been Pwned breach catalog",
-      "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "published": "2026-10-18T04:50:13Z",
-      "affectedAccounts": 117574,
-      "note": "In May 2026, the French holiday rental network <a href=\"https://www.cyberattaque.org/gites-de-france-les-reservations-de-389-000-clients-dans-une-fuite-de-donnees/\" target=\"_blank\" rel=\"noopener\">Gîtes de France suffered a data breach</a> affecting some of its departmental branches. The incident exposed hundreds of thousands of customer records, including 118k unique email addresses alongside names, phone numbers, postal addresses and booking details."
-    },
-    {
-      "title": "Crunchbase",
-      "type": "data breach",
-      "source": "Have I Been Pwned breach catalog",
-      "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "published": "2026-10-14T06:01:26Z",
-      "affectedAccounts": 559908,
-      "note": "In January 2026, the private company intelligence platform <a href=\"https://www.securityweek.com/crunchbase-confirms-data-breach-after-hacking-claims/\" target=\"_blank\" rel=\"noopener\">Crunchbase was targeted in a ShinyHunters \"pay or leak\" extortion attempt</a>. Data allegedly obtained from the company was subsequently published publicly and included 560k unique email addresses, largely belonging to leads and business contacts. Other data included names, physical addresses, phone numbers, job tit"
-    },
-    {
       "title": "Data broker privacy watch",
       "type": "data broker / privacy",
       "source": "WireShield guidance",
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "note": "Recheck broker opt-out results every 30-90 days; many brokers repopulate data. Keep broker name, profile URL, date requested, and confirmation emails."
     },
     {
@@ -457,7 +457,7 @@
       "type": "bloatware / potentially unwanted software",
       "source": "Microsoft unwanted software evaluation criteria",
       "url": "https://learn.microsoft.com/en-us/unified-secops/criteria",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "note": "Watch for software that changes browser settings, injects ads, bundles unwanted offers, hides removal paths, exaggerates cleanup claims, or uses misleading install prompts."
     },
     {
@@ -465,7 +465,7 @@
       "type": "remote-access scam",
       "source": "WireShield guidance from FTC/CISA-style scam prevention",
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "note": "Treat unexpected requests to install AnyDesk, TeamViewer, UltraViewer, RustDesk, or ScreenConnect as high risk, especially when paired with refunds, bank warnings, crypto, or gift cards."
     }
   ]
