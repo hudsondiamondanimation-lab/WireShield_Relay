@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T08:55:34Z",
+  "generatedAt": "2026-12-04T17:39:14Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-04T08:55:29Z",
+      "checkedAt": "2026-12-04T17:39:10Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-04T08:55:29Z",
+      "checkedAt": "2026-12-04T17:39:10Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 42133,
+      "count": 42206,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-04T08:55:31Z",
+      "checkedAt": "2026-12-04T17:39:12Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-04T08:55:32Z",
+      "checkedAt": "2026-12-04T17:39:12Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-04T08:55:32Z",
+      "checkedAt": "2026-12-04T17:39:13Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -71,6 +71,17 @@
       "confidence": 95,
       "source": "OpenPhish community feed",
       "firstSeen": "2026-06-20T19:33:59+00:00",
+      "lastSeen": "2026-12-04",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "kntn.ly",
+      "url": "http://kntn.ly/c29db6e6",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2025-12-10T21:33:39+00:00",
       "lastSeen": "2026-12-04",
       "note": "Imported automatically from OpenPhish community feed."
     },
@@ -5213,12 +5224,12 @@
     },
     {
       "domain": "eprime-remboursements.com",
-      "url": "https://eprime-remboursements.com/accueil.php",
+      "url": "https://eprime-remboursements.com/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-30T16:50:31+00:00",
+      "firstSeen": "2026-11-30T16:50:43+00:00",
       "lastSeen": "2026-11-30T17:02:02+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -10768,12 +10779,12 @@
     },
     {
       "domain": "registro-cita-digital-arbgf-2026.cr-web.workers.dev",
-      "url": "https://registro-cita-digital-arbgf-2026.cr-web.workers.dev/servicios",
+      "url": "https://registro-cita-digital-arbgf-2026.cr-web.workers.dev",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-26T18:16:17+00:00",
+      "firstSeen": "2026-11-26T18:16:23+00:00",
       "lastSeen": "2026-11-26T18:21:37+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -355046,7 +355057,7 @@
     },
     {
       "domain": "esacociyu41-cloud.github.io",
-      "url": "https://esacociyu41-cloud.github.io/ld/",
+      "url": "http://esacociyu41-cloud.github.io/ld",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
@@ -440666,17 +440677,6 @@
       "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9288335)",
       "firstSeen": "2025-12-11T17:28:25+00:00",
       "lastSeen": "2025-12-11T17:32:14+00:00",
-      "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "kntn.ly",
-      "url": "https://kntn.ly/fa4d59a9",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9287839)",
-      "firstSeen": "2025-12-10T21:33:39+00:00",
-      "lastSeen": "2025-12-11T14:42:04+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
