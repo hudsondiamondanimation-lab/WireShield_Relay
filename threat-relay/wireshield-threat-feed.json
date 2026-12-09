@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T06:58:53Z",
+  "generatedAt": "2026-12-09T22:11:05Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-09T06:58:50Z",
+      "checkedAt": "2026-12-09T22:11:01Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-09T06:58:50Z",
+      "checkedAt": "2026-12-09T22:11:01Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 42138,
+      "count": 42158,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-09T06:58:51Z",
+      "checkedAt": "2026-12-09T22:11:02Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-09T06:58:51Z",
+      "checkedAt": "2026-12-09T22:11:02Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-09T06:58:51Z",
+      "checkedAt": "2026-12-09T22:11:02Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -62,6 +62,17 @@
       "firstSeen": "2026-06-26",
       "lastSeen": "2026-12-09",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
+    },
+    {
+      "domain": "jepebanget.xyz",
+      "url": "https://jepebanget.xyz/5H9Wb",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-12-09T06:55:06+00:00",
+      "lastSeen": "2026-12-09T07:02:12+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "s.id",
@@ -1656,6 +1667,17 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-12-08T16:32:43+00:00",
       "lastSeen": "2026-12-08T17:51:52+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
+      "domain": "sbqhvxjuynerazmhghwq.supabase.co",
+      "url": "https://sbqhvxjuynerazmhghwq.supabase.co",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-12-03T01:09:16+00:00",
+      "lastSeen": "2026-12-08T17:41:45+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -5521,13 +5543,13 @@
     },
     {
       "domain": "allegro.pl-7563897653.cfd",
-      "url": "https://allegro.pl-7563897653.cfd/geforce-rtx-5070-ti-eagle-oc-ice/hbkf89ewxm5h",
+      "url": "http://allegro.pl-7563897653.cfd/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-06T02:56:55+00:00",
-      "lastSeen": "2026-12-06T03:02:10+00:00",
+      "firstSeen": "2026-12-06T03:14:26+00:00",
+      "lastSeen": "2026-12-06T03:21:45+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -9524,17 +9546,6 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
-      "domain": "sbqhvxjuynerazmhghwq.supabase.co",
-      "url": "https://sbqhvxjuynerazmhghwq.supabase.co/functions/v1/sync-preferences",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-03T20:38:59+00:00",
-      "lastSeen": "2026-12-03T20:51:56+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
       "domain": "infocr.dev",
       "url": "https://infocr.dev/",
       "type": "phishing",
@@ -11142,12 +11153,12 @@
     },
     {
       "domain": "jpod45795282.pro",
-      "url": "https://jpod45795282.pro/loading.php",
+      "url": "https://jpod45795282.pro/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-03T05:50:47+00:00",
+      "firstSeen": "2026-12-03T05:50:57+00:00",
       "lastSeen": "2026-12-03T06:11:43+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -11450,12 +11461,12 @@
     },
     {
       "domain": "bdll45795280.pro",
-      "url": "https://bdll45795280.pro/abonnements.php",
+      "url": "https://bdll45795280.pro/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-02T21:28:46+00:00",
+      "firstSeen": "2026-12-02T21:29:12+00:00",
       "lastSeen": "2026-12-02T21:31:40+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -28049,12 +28060,12 @@
     },
     {
       "domain": "allegrolokalnie.pl-0ferta265432.sbs",
-      "url": "http://allegrolokalnie.pl-0ferta265432.sbs/msi-geforce-rtx-3060-ventus-2x/63279/cart",
+      "url": "http://allegrolokalnie.pl-0ferta265432.sbs/msi-geforce-rtx-3060-ventus-2x/63279",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-21T17:36:00+00:00",
+      "firstSeen": "2026-11-21T17:36:12+00:00",
       "lastSeen": "2026-11-21T17:41:23+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -36459,6 +36470,17 @@
       "confidence": 95,
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-11-16T09:29:21+00:00",
+      "lastSeen": "2026-11-16T21:21:42+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
+      "domain": "qlw.dnx.mybluehost.me",
+      "url": "https://qlw.dnx.mybluehost.me/gci/approvee/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-11-16T09:02:18+00:00",
       "lastSeen": "2026-11-16T21:21:42+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -46207,17 +46229,6 @@
       "firstSeen": "2026-11-09T12:30:18+00:00",
       "lastSeen": "2026-11-09T12:41:34+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "qlw.dnx.mybluehost.me",
-      "url": "https://qlw.dnx.mybluehost.me/infoos/urga/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-09T11:40:31+00:00",
-      "lastSeen": "2026-11-09T11:51:45+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "bn-courriers-informations.bolt.host",
@@ -62135,17 +62146,6 @@
       "firstSeen": "2026-10-27T07:44:41+00:00",
       "lastSeen": "2026-10-27T07:51:36+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "jepebanget.xyz",
-      "url": "https://jepebanget.xyz/nxsuh",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9550684)",
-      "firstSeen": "2026-10-27T07:44:18+00:00",
-      "lastSeen": "2026-10-27T07:51:36+00:00",
-      "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
       "domain": "sesja-2a9h-pkobiznes.pl-firma.net",
@@ -214455,7 +214455,7 @@
     },
     {
       "domain": "geckotristate.com",
-      "url": "https://geckotristate.com/wed/",
+      "url": "https://geckotristate.com/wed",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
@@ -512334,6 +512334,17 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
+      "domain": "www.itei.org.mx",
+      "url": "https://www.itei.org.mx/v3/swf/mpp/authflow/webapps/?country.x=US&locale.x=en_US%3E&client=e5551483aba70b3082c9a9b41c54b0c3",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2024-12-15T23:20:29+00:00",
+      "lastSeen": "2024-12-15T23:22:13+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "pub-0c7c9fb76958458da77f1c1037ce3d2a.r2.dev",
       "url": "https://pub-0c7c9fb76958458da77f1c1037ce3d2a.r2.dev/index.html",
       "type": "phishing",
@@ -532230,17 +532241,6 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2024-07-16T04:00:22+00:00",
       "lastSeen": "2024-07-16T04:04:26+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "www.itei.org.mx",
-      "url": "https://www.itei.org.mx/d863/menu/dashboard/limit/?country.x=US&locale.x=en_US%3E&client=156b160b762f43f297c604792a050622",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2024-07-16T03:35:20+00:00",
-      "lastSeen": "2024-07-16T03:43:00+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
