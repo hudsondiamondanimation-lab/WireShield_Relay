@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T22:11:05Z",
+  "generatedAt": "2026-12-10T10:26:30Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-09T22:11:01Z",
+      "checkedAt": "2026-12-10T10:26:26Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-09T22:11:01Z",
+      "checkedAt": "2026-12-10T10:26:26Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 42158,
+      "count": 42171,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-09T22:11:02Z",
+      "checkedAt": "2026-12-10T10:26:28Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-09T22:11:02Z",
+      "checkedAt": "2026-12-10T10:26:28Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-09T22:11:02Z",
+      "checkedAt": "2026-12-10T10:26:28Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -60,8 +60,41 @@
       "confidence": 99,
       "source": "Google Safe Browsing public test host",
       "firstSeen": "2026-06-26",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
+    },
+    {
+      "domain": "roblox.com.kz",
+      "url": "https://roblox.com.kz/users/4216952447/profile",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-06-20T19:33:59+00:00",
+      "lastSeen": "2026-12-10",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "i.gal",
+      "url": "https://i.gal/BS0bF",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-04-26T23:42:21+00:00",
+      "lastSeen": "2026-12-10",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "www.5mp.eu",
+      "url": "http://www.5mp.eu/fajlok2/wbsercpst/index_www.5mp.eu_.html",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-02-26T18:46:32+00:00",
+      "lastSeen": "2026-12-10",
+      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "jepebanget.xyz",
@@ -4957,17 +4990,6 @@
       "firstSeen": "2026-12-07T03:06:19+00:00",
       "lastSeen": "2026-12-07T03:51:41+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "roblox.com.kz",
-      "url": "http://roblox.com.kz/users/205525624/profile",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-06-20T19:33:59+00:00",
-      "lastSeen": "2026-12-07",
-      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "allegro.modernforce.cfd",
@@ -23781,12 +23803,12 @@
     },
     {
       "domain": "information-eprime.com",
-      "url": "https://information-eprime.com/?campaign=wmyblog.com",
+      "url": "https://information-eprime.com/?campaign=xyptscps.com",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-24T19:02:59+00:00",
+      "firstSeen": "2026-11-24T19:03:46+00:00",
       "lastSeen": "2026-11-24T19:11:39+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -34571,6 +34593,17 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
+      "domain": "pauhfgdy5489949dzdfz4d98z4d.cfolks.pl",
+      "url": "https://pauhfgdy5489949dzdfz4d98z4d.cfolks.pl/wp-content/da/gag/web/login.php",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-11-17T08:57:05+00:00",
+      "lastSeen": "2026-11-17T15:31:49+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "hh-homebase.de",
       "url": "https://hh-homebase.de/Yeomans/download.html",
       "type": "phishing",
@@ -35997,17 +36030,6 @@
       "confidence": 95,
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-11-16T14:53:19+00:00",
-      "lastSeen": "2026-11-16T23:21:32+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "pauhfgdy5489949dzdfz4d98z4d.cfolks.pl",
-      "url": "https://pauhfgdy5489949dzdfz4d98z4d.cfolks.pl/wp-content/dahi/ga/web/login.php",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-16T14:34:55+00:00",
       "lastSeen": "2026-11-16T23:21:32+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -93408,17 +93430,6 @@
       "firstSeen": "2026-10-01T23:49:59+00:00",
       "lastSeen": "2026-10-02T00:02:13+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "i.gal",
-      "url": "https://i.gal/zRGUv",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-04-26T23:42:21+00:00",
-      "lastSeen": "2026-10-02",
-      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "allegrolokalnie.pl38235.top",
@@ -253075,6 +253086,17 @@
       "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
+      "domain": "www.rajr-sroc.pt",
+      "url": "https://www.rajr-sroc.pt/pass/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-06-25T11:23:34+00:00",
+      "lastSeen": "2026-06-25T11:33:09+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "www.slcpi.org",
       "url": "https://www.slcpi.org/gp/?email=redacted@abuse.ionos.com&name=Udo%20Ohnemus",
       "type": "phishing",
@@ -253325,17 +253347,6 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-06-25T06:38:14+00:00",
       "lastSeen": "2026-06-25T06:52:33+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "www.rajr-sroc.pt",
-      "url": "https://www.rajr-sroc.pt/ace/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-06-25T06:00:18+00:00",
-      "lastSeen": "2026-06-25T06:22:45+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -429645,17 +429656,6 @@
       "firstSeen": "2026-02-26T18:45:48+00:00",
       "lastSeen": "2026-02-26T19:12:57+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "www.5mp.eu",
-      "url": "https://www.5mp.eu/fajlok2/scba/index_www.5mp.eu_.html",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9355057)",
-      "firstSeen": "2026-02-26T18:46:32+00:00",
-      "lastSeen": "2026-02-26T19:12:57+00:00",
-      "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
       "domain": "latam.orbitor.dev",
