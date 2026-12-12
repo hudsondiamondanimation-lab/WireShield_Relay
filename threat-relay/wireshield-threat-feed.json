@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T20:09:38Z",
+  "generatedAt": "2026-12-12T10:30:46Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-11T20:09:34Z",
+      "checkedAt": "2026-12-12T10:30:43Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-11T20:09:34Z",
+      "checkedAt": "2026-12-12T10:30:43Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 42283,
+      "count": 42179,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-11T20:09:36Z",
+      "checkedAt": "2026-12-12T10:30:45Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-11T20:09:36Z",
+      "checkedAt": "2026-12-12T10:30:45Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-11T20:09:37Z",
+      "checkedAt": "2026-12-12T10:30:46Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -60,7 +60,7 @@
       "confidence": 99,
       "source": "Google Safe Browsing public test host",
       "firstSeen": "2026-06-26",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
     },
     {
@@ -2782,12 +2782,12 @@
     },
     {
       "domain": "vinted.8245x129n9.top",
-      "url": "https://vinted.8245x129n9.top/konsola-playstation-5-pro-i-2-pa/1oyv2bgkncnq",
+      "url": "https://vinted.8245x129n9.top/konsola-playstation-5-pro-plus-g/1v6n94zvwyv6",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-09T20:46:07+00:00",
+      "firstSeen": "2026-12-09T20:46:57+00:00",
       "lastSeen": "2026-12-09T20:51:49+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -4750,17 +4750,6 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
-      "domain": "solicitafacilpersonas.click",
-      "url": "https://solicitafacilpersonas.click/Beneficiospersonas/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-10-03T04:21:07+00:00",
-      "lastSeen": "2026-12-08T20:31:57+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
       "domain": "phishingexample.com",
       "url": "https://phishingexample.com",
       "type": "phishing",
@@ -5000,6 +4989,17 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-11-13T23:52:35+00:00",
       "lastSeen": "2026-12-08T20:02:21+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
+      "domain": "solicitafacilpersonas.click",
+      "url": "https://solicitafacilpersonas.click/Beneficiospersonas/home/index.html",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-10-03T04:21:08+00:00",
+      "lastSeen": "2026-12-08T19:51:52+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -12439,6 +12439,17 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
+      "domain": "dkbservice.sviluppo.host",
+      "url": "https://dkbservice.sviluppo.host/de/content/login.php",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-12-04T12:30:13+00:00",
+      "lastSeen": "2026-12-04T12:41:46+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "espace-abonnement-pv.kimi.page",
       "url": "https://espace-abonnement-pv.kimi.page/",
       "type": "phishing",
@@ -14460,17 +14471,6 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-12-03T16:55:47+00:00",
       "lastSeen": "2026-12-03T17:02:07+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "dkbservice.sviluppo.host",
-      "url": "https://dkbservice.sviluppo.host/de/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-03T16:30:13+00:00",
-      "lastSeen": "2026-12-03T16:41:43+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -22384,12 +22384,12 @@
     },
     {
       "domain": "find-cloudb-us.help",
-      "url": "http://find-cloudb-us.help/isignesp.php",
+      "url": "https://find-cloudb-us.help/isignesp.php",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-28T13:20:19+00:00",
+      "firstSeen": "2026-11-28T13:20:20+00:00",
       "lastSeen": "2026-11-28T13:31:40+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -23253,12 +23253,12 @@
     },
     {
       "domain": "attente-livraisondomicile.bolt.host",
-      "url": "https://attente-livraisondomicile.bolt.host/index.html",
+      "url": "https://attente-livraisondomicile.bolt.host/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-27T20:40:22+00:00",
+      "firstSeen": "2026-11-27T20:40:34+00:00",
       "lastSeen": "2026-11-27T20:51:49+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -25525,6 +25525,17 @@
       "confidence": 95,
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-11-26T15:13:59+00:00",
+      "lastSeen": "2026-11-26T16:01:59+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
+      "domain": "qlw.dnx.mybluehost.me",
+      "url": "https://qlw.dnx.mybluehost.me/cgmail/raoladhost/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-11-26T15:07:56+00:00",
       "lastSeen": "2026-11-26T16:01:59+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -31975,6 +31986,17 @@
       "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
+      "domain": "allegrolokalnie.pl-oferta749370.lol",
+      "url": "https://allegrolokalnie.pl-oferta749370.lol/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-11-22T08:40:34+00:00",
+      "lastSeen": "2026-11-22T08:41:37+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "maxis-h.biz.id",
       "url": "http://maxis-h.biz.id/max",
       "type": "phishing",
@@ -32589,17 +32611,6 @@
       "firstSeen": "2026-11-21T18:59:52+00:00",
       "lastSeen": "2026-11-21T19:01:53+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "allegrolokalnie.pl-oferta749370.lol",
-      "url": "http://allegrolokalnie.pl-oferta749370.lol/api/uam/meta?c=e4fe3ede116bc112bf7be1dbc10f63c3",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-21T18:44:57+00:00",
-      "lastSeen": "2026-11-21T18:52:16+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "allegrolokalnie.dk-transportujemy72695.cyou",
@@ -34803,12 +34814,12 @@
     },
     {
       "domain": "d3ixcffzcz1zze.cloudfront.net",
-      "url": "https://d3ixcffzcz1zze.cloudfront.net/gx/index.html?phone=%2B1-888-902-2787",
+      "url": "https://d3ixcffzcz1zze.cloudfront.net/?phone=%2B1-888-902-2787",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-20T02:36:14+00:00",
+      "firstSeen": "2026-11-20T02:36:35+00:00",
       "lastSeen": "2026-11-20T02:41:35+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -41035,17 +41046,6 @@
       "confidence": 95,
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-11-16T09:29:21+00:00",
-      "lastSeen": "2026-11-16T21:21:42+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "qlw.dnx.mybluehost.me",
-      "url": "https://qlw.dnx.mybluehost.me/gci/approvee/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-16T09:02:18+00:00",
       "lastSeen": "2026-11-16T21:21:42+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -60186,6 +60186,17 @@
       "confidence": 95,
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-11-02T08:25:56+00:00",
+      "lastSeen": "2026-11-02T08:31:30+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
+      "domain": "mandrillapp.com",
+      "url": "https://mandrillapp.com/track/click/30779677/workr.z13.web.core.windows.net?p=eyJzIjoiTElobUJvTGtxZjJDa2s0dF9ibzZxRXRUUmM0IiwidiI6MiwicCI6IntcInVcIjozMDc3OTY3NyxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3dvcmtyLnoxMy53ZWIuY29yZS53aW5kb3dzLm5ldFxcXC9nbGEuaHRtbCNpbmZvQG11cC5jelwiLFwiaWRcIjpcImRlMzZlZjA3N2Y5YjQwN2E4NzQwYmM0MjgyNWNmNDNmXCIsXCJ1cmxfaWRzXCI6W1wiZWIzODRjYWRhZWUzZTMwZGFjMjc1ZWFiN2E1YjhkOWZhY2EwNTdlNFwiXSxcIm1zZ190c1wiOjE3OTMxODgyMDZ9In0",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-11-02T08:26:10+00:00",
       "lastSeen": "2026-11-02T08:31:30+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -118579,12 +118590,12 @@
     },
     {
       "domain": "bugahomes.com",
-      "url": "https://bugahomes.com/reds/",
+      "url": "http://bugahomes.com/reds/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-09-11T12:16:56+00:00",
+      "firstSeen": "2026-09-11T12:19:05+00:00",
       "lastSeen": "2026-09-11T22:01:47+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -322317,17 +322328,6 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-05-28T22:00:43+00:00",
       "lastSeen": "2026-05-28T22:12:41+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "mandrillapp.com",
-      "url": "https://mandrillapp.com/track/click/30640865/saharaagate.com?p=eyJzIjoiY1R6bnFaQTNqTV9WUWZBZWFXbmtZUjNvY3VvIiwidiI6MiwicCI6IntcInVcIjozMDY0MDg2NSxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3NhaGFyYWFnYXRlLmNvbVxcXC90ZXN0XFxcL1wiLFwiaWRcIjpcImI5Njk4MjQ3N2YyNDQ2NmJhMTM3ZmRjNThmZWVlZTNiXCIsXCJ1cmxfaWRzXCI6W1wiOGJmNWJhYmMzOGI1MDU5YjA4OWM1ZThiNjE1NmE4MGQ1YTkyZmE4YlwiXSxcIm1zZ190c1wiOjE3ODAwMDE4NDN9In0",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-05-28T21:30:57+00:00",
-      "lastSeen": "2026-05-28T21:52:12+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
