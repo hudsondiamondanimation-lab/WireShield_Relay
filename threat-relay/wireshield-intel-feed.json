@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T10:30:46Z",
+  "generatedAt": "2026-12-13T02:14:53Z",
   "description": "WireShield trusted-intelligence relay for scams, hacks, exploited vulnerabilities, breaches, malware, data brokers, and unwanted software.",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-12T10:30:43Z",
+      "checkedAt": "2026-12-13T02:14:49Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -18,16 +18,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-12T10:30:43Z",
+      "checkedAt": "2026-12-13T02:14:49Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 42179,
+      "count": 42107,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-12T10:30:45Z",
+      "checkedAt": "2026-12-13T02:14:51Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -36,7 +36,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-12T10:30:45Z",
+      "checkedAt": "2026-12-13T02:14:51Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -45,7 +45,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-12T10:30:46Z",
+      "checkedAt": "2026-12-13T02:14:51Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     },
     {
@@ -54,7 +54,7 @@
       "status": "failed",
       "count": 0,
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "checkedAt": "2026-12-12T10:30:46Z",
+      "checkedAt": "2026-12-13T02:14:52Z",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -63,7 +63,7 @@
       "status": "ok",
       "count": 1,
       "url": "https://www.cisa.gov/news.xml",
-      "checkedAt": "2026-12-12T10:30:46Z",
+      "checkedAt": "2026-12-13T02:14:52Z",
       "note": "RSS/news items imported."
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "count": 15,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "checkedAt": "2026-12-12T10:30:46Z",
+      "checkedAt": "2026-12-13T02:14:52Z",
       "note": "Recent exploited vulnerabilities imported."
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
-      "checkedAt": "2026-12-12T10:30:46Z",
+      "checkedAt": "2026-12-13T02:14:53Z",
       "note": "Recent critical CVEs imported."
     },
     {
@@ -90,7 +90,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "checkedAt": "2026-12-12T10:30:46Z",
+      "checkedAt": "2026-12-13T02:14:53Z",
       "note": "Recent breach catalog items imported."
     },
     {
@@ -99,7 +99,7 @@
       "status": "ok",
       "count": 3,
       "url": "local",
-      "checkedAt": "2026-12-12T10:30:46Z",
+      "checkedAt": "2026-12-13T02:14:53Z",
       "note": "Data broker, bloatware, and scam safety guidance added."
     }
   ],
@@ -109,7 +109,7 @@
       "type": "source-status",
       "source": "FTC consumer alerts",
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "published": "2026-12-12",
+      "published": "2026-12-13",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -337,6 +337,15 @@
       "note": "Type confusion in V8 in Google Chrome prior to 140.0.7339.185 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: High)"
     },
     {
+      "title": "Fnatic",
+      "type": "data breach",
+      "source": "Have I Been Pwned breach catalog",
+      "url": "https://haveibeenpwned.com/api/v3/breaches",
+      "published": "2026-12-12T15:59:56Z",
+      "affectedAccounts": 269727,
+      "note": "In December 2026, the esports organisation <a href=\"https://www.sheepesports.com/en/articles/fnatic-reportedly-targeted-in-data-breach-claim-involving-more-than-305-000-user-accounts/en\" target=\"_blank\" rel=\"noopener\">Fnatic suffered a data breach</a> that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases and, for some accounts, hashed passwords. <a href=\"https://x.com/FNATIC/status/213"
+    },
+    {
       "title": "BreachForums (breached.st)",
       "type": "data breach",
       "source": "Have I Been Pwned breach catalog",
@@ -436,20 +445,11 @@
       "note": "In May 2013, the Russian-language hacking forum YouHack suffered a data breach <a href=\"https://cybernews.com/security/billions-passwords-credentials-leaked-mother-of-all-breaches/\" target=\"_blank\" rel=\"noopener\">that was later redistributed as part of a larger corpus of data</a>. The breach exposed 107k forum members' email addresses, usernames, IP addresses and MD5 password hashes, most of which were unsalted. Forum posts also contained email address and password pairs belonging to other victi"
     },
     {
-      "title": "СберСпасибо (SberSpasibo)",
-      "type": "data breach",
-      "source": "Have I Been Pwned breach catalog",
-      "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "published": "2026-11-11T01:44:58Z",
-      "affectedAccounts": 3288711,
-      "note": "In March 2023, <a href=\"https://habr.com/ru/articles/721368/\" target=\"_blank\" rel=\"noopener\">data allegedly taken from СберСпасибо (SberSpasibo), the loyalty program of Russian bank Сбербанк (Sberbank), was published online</a>. The data contained records relating to 48M users, including 3.3M unique email addresses alongside phone numbers and dates of birth. Data also included bank card numbers stored as unsalted SHA-1 hashes, plus loyalty program details such as membership dates and the redempt"
-    },
-    {
       "title": "Data broker privacy watch",
       "type": "data broker / privacy",
       "source": "WireShield guidance",
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "published": "2026-12-12",
+      "published": "2026-12-13",
       "note": "Recheck broker opt-out results every 30-90 days; many brokers repopulate data. Keep broker name, profile URL, date requested, and confirmation emails."
     },
     {
@@ -457,7 +457,7 @@
       "type": "bloatware / potentially unwanted software",
       "source": "Microsoft unwanted software evaluation criteria",
       "url": "https://learn.microsoft.com/en-us/unified-secops/criteria",
-      "published": "2026-12-12",
+      "published": "2026-12-13",
       "note": "Watch for software that changes browser settings, injects ads, bundles unwanted offers, hides removal paths, exaggerates cleanup claims, or uses misleading install prompts."
     },
     {
@@ -465,7 +465,7 @@
       "type": "remote-access scam",
       "source": "WireShield guidance from FTC/CISA-style scam prevention",
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "published": "2026-12-12",
+      "published": "2026-12-13",
       "note": "Treat unexpected requests to install AnyDesk, TeamViewer, UltraViewer, RustDesk, or ScreenConnect as high risk, especially when paired with refunds, bank warnings, crypto, or gift cards."
     }
   ]
