@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T19:39:48Z",
+  "generatedAt": "2026-12-17T01:02:55Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-16T19:39:44Z",
+      "checkedAt": "2026-12-17T01:02:53Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-16T19:39:44Z",
+      "checkedAt": "2026-12-17T01:02:53Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 41826,
+      "count": 41829,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-16T19:39:46Z",
+      "checkedAt": "2026-12-17T01:02:54Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-16T19:39:46Z",
+      "checkedAt": "2026-12-17T01:02:54Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-16T19:39:47Z",
+      "checkedAt": "2026-12-17T01:02:54Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -60,8 +60,30 @@
       "confidence": 99,
       "source": "Google Safe Browsing public test host",
       "firstSeen": "2026-06-26",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
+    },
+    {
+      "domain": "www.roblox.com.et",
+      "url": "http://www.roblox.com.et/users/1413971851/profile/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-05-26T17:09:50+00:00",
+      "lastSeen": "2026-12-17",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "sprl.me",
+      "url": "https://sprl.me/Ajukan-pemulihan-akun",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-07-24T01:07:21+00:00",
+      "lastSeen": "2026-12-17",
+      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "allegro.body0329-120.beer",
@@ -401,17 +423,6 @@
       "confidence": 95,
       "source": "OpenPhish community feed",
       "firstSeen": "2026-12-15T10:23:12+00:00",
-      "lastSeen": "2026-12-16",
-      "note": "Imported automatically from OpenPhish community feed."
-    },
-    {
-      "domain": "www.roblox.com.et",
-      "url": "https://www.roblox.com.et/games/82205993156224/Walk-10000-Stairs-for-Neko-Girl?privateServerLinkCode=77950626177741517817728744675256",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-05-26T17:09:50+00:00",
       "lastSeen": "2026-12-16",
       "note": "Imported automatically from OpenPhish community feed."
     },
@@ -11362,7 +11373,7 @@
     },
     {
       "domain": "eprime-relation-facture.com",
-      "url": "https://eprime-relation-facture.com/white.php",
+      "url": "https://eprime-relation-facture.com/accueil.php",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
@@ -28588,12 +28599,12 @@
     },
     {
       "domain": "retrait-colis-poste-suisse.bolt.host",
-      "url": "https://retrait-colis-poste-suisse.bolt.host/index.html",
+      "url": "https://retrait-colis-poste-suisse.bolt.host/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-30T17:22:12+00:00",
+      "firstSeen": "2026-11-30T17:22:24+00:00",
       "lastSeen": "2026-11-30T17:31:50+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -55931,17 +55942,6 @@
       "firstSeen": "2026-11-11T23:51:47+00:00",
       "lastSeen": "2026-11-12T00:02:36+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "sprl.me",
-      "url": "https://sprl.me/Aktivasi-pemulihan-akun-gopay",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-07-24T01:07:21+00:00",
-      "lastSeen": "2026-11-12",
-      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "olx.o1080483.shop",
