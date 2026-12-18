@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T01:48:22Z",
+  "generatedAt": "2026-12-18T07:19:51Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-18T01:48:17Z",
+      "checkedAt": "2026-12-18T07:19:48Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-18T01:48:17Z",
+      "checkedAt": "2026-12-18T07:19:48Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 41732,
+      "count": 41704,
       "url": "https://data.phishtank.com/data/online-valid.json",
-      "checkedAt": "2026-12-18T01:48:20Z",
+      "checkedAt": "2026-12-18T07:19:49Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-18T01:48:20Z",
+      "checkedAt": "2026-12-18T07:19:49Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-18T01:48:21Z",
+      "checkedAt": "2026-12-18T07:19:50Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -62,6 +62,61 @@
       "firstSeen": "2026-06-26",
       "lastSeen": "2026-12-18",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
+    },
+    {
+      "domain": "monespacesvideos.com",
+      "url": "https://monespacesvideos.com/captcha",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9577681)",
+      "firstSeen": "2026-12-18T05:57:35+00:00",
+      "lastSeen": "2026-12-18T06:02:28+00:00",
+      "note": "Imported automatically from PhishTank verified-online feed."
+    },
+    {
+      "domain": "allegrolokalnie.pl-25159215982193.shop",
+      "url": "https://allegrolokalnie.pl-25159215982193.shop",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9577678)",
+      "firstSeen": "2026-12-18T05:23:14+00:00",
+      "lastSeen": "2026-12-18T05:31:51+00:00",
+      "note": "Imported automatically from PhishTank verified-online feed."
+    },
+    {
+      "domain": "allegro.id4782531.shop",
+      "url": "https://allegro.id4782531.shop/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9577654)",
+      "firstSeen": "2026-12-18T03:56:35+00:00",
+      "lastSeen": "2026-12-18T04:02:23+00:00",
+      "note": "Imported automatically from PhishTank verified-online feed."
+    },
+    {
+      "domain": "allegro.sdddde.sbs",
+      "url": "http://allegro.sdddde.sbs",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9577627)",
+      "firstSeen": "2026-12-18T01:18:33+00:00",
+      "lastSeen": "2026-12-18T01:22:00+00:00",
+      "note": "Imported automatically from PhishTank verified-online feed."
+    },
+    {
+      "domain": "www.allegrolokalnie.oreon.sbs",
+      "url": "http://www.allegrolokalnie.oreon.sbs",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9577626)",
+      "firstSeen": "2026-12-18T01:18:22+00:00",
+      "lastSeen": "2026-12-18T01:22:00+00:00",
+      "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
       "domain": "olx.ofeta-905435345.sbs",
@@ -10695,8 +10750,8 @@
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9573757)",
-      "firstSeen": "2026-12-11T19:24:00+00:00",
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9573758)",
+      "firstSeen": "2026-12-11T19:24:36+00:00",
       "lastSeen": "2026-12-11T19:31:48+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
     },
@@ -22659,12 +22714,12 @@
     },
     {
       "domain": "allegro.drivefocus.cfd",
-      "url": "http://allegro.drivefocus.cfd",
+      "url": "http://allegro.drivefocus.cfd/jsmwmz0eemzh",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9570360)",
-      "firstSeen": "2026-12-05T23:05:25+00:00",
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9570361)",
+      "firstSeen": "2026-12-05T23:05:27+00:00",
       "lastSeen": "2026-12-05T23:11:37+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
     },
@@ -549995,61 +550050,6 @@
       "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=8651297)",
       "firstSeen": "2024-07-12T02:08:01+00:00",
       "lastSeen": "2024-07-12T02:13:22+00:00",
-      "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "ergoterapiacaribu.ch",
-      "url": "https://ergoterapiacaribu.ch",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=8628996)",
-      "firstSeen": "2024-06-25T12:42:18+00:00",
-      "lastSeen": "2024-07-12T01:53:47+00:00",
-      "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "sso.cuban.workers.dev",
-      "url": "https://sso.cuban.workers.dev",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2024-07-12T01:10:02+00:00",
-      "lastSeen": "2024-07-12T01:13:13+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "crlzaq.webwave.dev",
-      "url": "https://crlzaq.webwave.dev/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=8651141)",
-      "firstSeen": "2024-07-12T00:52:52+00:00",
-      "lastSeen": "2024-07-12T01:04:21+00:00",
-      "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "biokanetics.wpenginepowered.com",
-      "url": "https://biokanetics.wpenginepowered.com/wp-content/uploads/2023/06/somnus-group-shot-22.webp",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=8651144)",
-      "firstSeen": "2024-07-12T00:53:32+00:00",
-      "lastSeen": "2024-07-12T01:04:21+00:00",
-      "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "g40kvg.webwave.dev",
-      "url": "https://g40kvg.webwave.dev/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=8651140)",
-      "firstSeen": "2024-07-12T00:52:41+00:00",
-      "lastSeen": "2024-07-12T01:04:21+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
     }
   ]
