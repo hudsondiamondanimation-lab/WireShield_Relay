@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T18:48:13Z",
+  "generatedAt": "2026-12-18T22:29:02Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-18T18:48:10Z",
+      "checkedAt": "2026-12-18T22:28:58Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-18T18:48:10Z",
+      "checkedAt": "2026-12-18T22:28:58Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 41704,
+      "count": 41669,
       "url": "https://data.phishtank.com/data/online-valid.json",
-      "checkedAt": "2026-12-18T18:48:11Z",
+      "checkedAt": "2026-12-18T22:29:00Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-18T18:48:11Z",
+      "checkedAt": "2026-12-18T22:29:00Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-18T18:48:12Z",
+      "checkedAt": "2026-12-18T22:29:01Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -62,6 +62,39 @@
       "firstSeen": "2026-06-26",
       "lastSeen": "2026-12-18",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
+    },
+    {
+      "domain": "simpole.nl",
+      "url": "https://simpole.nl/storage/workshops/workshops/filialement/overview/pos.php",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9578072)",
+      "firstSeen": "2026-12-18T20:17:08+00:00",
+      "lastSeen": "2026-12-18T22:11:53+00:00",
+      "note": "Imported automatically from PhishTank verified-online feed."
+    },
+    {
+      "domain": "wvwbancainternacional.eninternet.online",
+      "url": "https://wvwbancainternacional.eninternet.online/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9578083)",
+      "firstSeen": "2026-12-18T21:00:18+00:00",
+      "lastSeen": "2026-12-18T21:11:59+00:00",
+      "note": "Imported automatically from PhishTank verified-online feed."
+    },
+    {
+      "domain": "empresasbifpe.sbs",
+      "url": "https://empresasbifpe.sbs/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9578073)",
+      "firstSeen": "2026-12-18T20:21:23+00:00",
+      "lastSeen": "2026-12-18T21:02:04+00:00",
+      "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
       "domain": "shrtn.io",
@@ -550018,39 +550051,6 @@
       "firstSeen": "2024-07-16T01:55:59+00:00",
       "lastSeen": "2024-07-16T02:09:53+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "a.rs6.net",
-      "url": "https://a.rs6.net/1/pc?ep=815265ee5288c2a7P8jVGT9i2hu88oLf5ioUhLaa3urDQZb6rBUSTbXouPxtUA7jVlcpE0wSqC91S4bbjdIw9s8R-ftEb4TXYZ4hPAoHqoiW2hi9gGby3hYU6U-4pCbhbqn1S1FN_9GibFQbtE67PnIAwKoWI8G9-NsKfBcLGgwF3yKRffDblYC76PFCwkwbz_XI13-mjJCnOKZCTBCoXD7_pQz4uTFV3JDO2u_EOWAuxZJs8Sjt14Nf5Cg&amp;amp;c=",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=8658014)",
-      "firstSeen": "2024-07-15T21:19:17+00:00",
-      "lastSeen": "2024-07-15T21:23:40+00:00",
-      "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "pub-8c1c14c3b0d64d0099312bb4670f2e23.r2.dev",
-      "url": "https://pub-8c1c14c3b0d64d0099312bb4670f2e23.r2.dev/hjokedd.html",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2024-07-15T20:26:17+00:00",
-      "lastSeen": "2024-07-15T20:33:27+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "to.lk",
-      "url": "https://to.lk/FaHBIe",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=8657369)",
-      "firstSeen": "2024-07-15T12:32:47+00:00",
-      "lastSeen": "2024-07-15T16:53:13+00:00",
-      "note": "Imported automatically from PhishTank verified-online feed."
     }
   ]
 }
