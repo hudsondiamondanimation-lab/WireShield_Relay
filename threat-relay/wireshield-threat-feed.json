@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T22:29:02Z",
+  "generatedAt": "2026-12-19T01:31:04Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-18T22:28:58Z",
+      "checkedAt": "2026-12-19T01:31:01Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-18T22:28:58Z",
+      "checkedAt": "2026-12-19T01:31:01Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 41669,
+      "count": 41632,
       "url": "https://data.phishtank.com/data/online-valid.json",
-      "checkedAt": "2026-12-18T22:29:00Z",
+      "checkedAt": "2026-12-19T01:31:02Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-18T22:29:00Z",
+      "checkedAt": "2026-12-19T01:31:02Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-18T22:29:01Z",
+      "checkedAt": "2026-12-19T01:31:03Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -60,8 +60,41 @@
       "confidence": 99,
       "source": "Google Safe Browsing public test host",
       "firstSeen": "2026-06-26",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
+    },
+    {
+      "domain": "www.roblox.com.et",
+      "url": "http://www.roblox.com.et/users/2382934507/profile/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-05-26T17:09:50+00:00",
+      "lastSeen": "2026-12-19",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "roblox.com.kz",
+      "url": "http://roblox.com.kz/users/1293316998/profile",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-06-20T19:33:59+00:00",
+      "lastSeen": "2026-12-19",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "robiox.com.af",
+      "url": "https://robiox.com.af/games/142823291/Murder-Mystery-2?privateServerLinkCode=45097745810121503042908923966143",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-05-29T05:57:03+00:00",
+      "lastSeen": "2026-12-19",
+      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "simpole.nl",
@@ -2638,17 +2671,6 @@
       "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
-      "domain": "www.roblox.com.et",
-      "url": "http://www.roblox.com.et/users/1413971851/profile/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-05-26T17:09:50+00:00",
-      "lastSeen": "2026-12-17",
-      "note": "Imported automatically from OpenPhish community feed."
-    },
-    {
       "domain": "sprl.me",
       "url": "https://sprl.me/Ajukan-pemulihan-akun",
       "type": "phishing",
@@ -2656,17 +2678,6 @@
       "confidence": 95,
       "source": "OpenPhish community feed",
       "firstSeen": "2026-07-24T01:07:21+00:00",
-      "lastSeen": "2026-12-17",
-      "note": "Imported automatically from OpenPhish community feed."
-    },
-    {
-      "domain": "roblox.com.kz",
-      "url": "https://roblox.com.kz/users/5118614341/profile",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-06-20T19:33:59+00:00",
       "lastSeen": "2026-12-17",
       "note": "Imported automatically from OpenPhish community feed."
     },
@@ -6500,11 +6511,11 @@
     },
     {
       "domain": "allegro.cooltrade.sbs",
-      "url": "http://allegro.cooltrade.sbs/42qkv3g",
+      "url": "http://allegro.cooltrade.sbs",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9575522)",
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9575521)",
       "firstSeen": "2026-12-15T08:25:50+00:00",
       "lastSeen": "2026-12-15T08:31:44+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
@@ -10394,12 +10405,12 @@
     },
     {
       "domain": "delightvisuals.ro",
-      "url": "https://delightvisuals.ro/api/campaigns/uni/form/app",
+      "url": "https://delightvisuals.ro/redirection/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9574101)",
-      "firstSeen": "2026-12-12T18:30:28+00:00",
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9574103)",
+      "firstSeen": "2026-12-12T18:33:17+00:00",
       "lastSeen": "2026-12-12T18:41:38+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
     },
@@ -16609,11 +16620,11 @@
     },
     {
       "domain": "prime-facture-traitement.com",
-      "url": "https://prime-facture-traitement.com/blog/",
+      "url": "https://prime-facture-traitement.com/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
-      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9572261)",
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9572260)",
       "firstSeen": "2026-12-09T14:18:07+00:00",
       "lastSeen": "2026-12-09T14:21:43+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
@@ -76633,17 +76644,6 @@
       "firstSeen": "2026-10-29T23:51:47+00:00",
       "lastSeen": "2026-10-30T00:02:22+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "robiox.com.af",
-      "url": "https://robiox.com.af/games/8832438757/PVP-Sword-Fighting?privateServerLinkCode=45097745810121503042908923966143",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-05-29T05:57:03+00:00",
-      "lastSeen": "2026-10-30",
-      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "allegrolokalnie.oglozsenie-281628.cfd",
