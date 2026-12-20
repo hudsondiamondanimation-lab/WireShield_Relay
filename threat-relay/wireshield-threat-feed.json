@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T17:57:25Z",
+  "generatedAt": "2026-12-20T21:08:03Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-20T17:57:21Z",
+      "checkedAt": "2026-12-20T21:07:51Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-20T17:57:21Z",
+      "checkedAt": "2026-12-20T21:07:51Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 41483,
+      "count": 41437,
       "url": "https://data.phishtank.com/data/online-valid.json",
-      "checkedAt": "2026-12-20T17:57:23Z",
+      "checkedAt": "2026-12-20T21:08:01Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-20T17:57:23Z",
+      "checkedAt": "2026-12-20T21:08:01Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-20T17:57:23Z",
+      "checkedAt": "2026-12-20T21:08:02Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -62,6 +62,17 @@
       "firstSeen": "2026-06-26",
       "lastSeen": "2026-12-20",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
+    },
+    {
+      "domain": "ferma1.top",
+      "url": "https://ferma1.top",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed (http://www.phishtank.com/phish_detail.php?phish_id=9578683)",
+      "firstSeen": "2026-12-20T08:28:11+00:00",
+      "lastSeen": "2026-12-20T18:41:50+00:00",
+      "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
       "domain": "allegro.kategoria-43556.cfd",
@@ -550040,17 +550051,6 @@
       "firstSeen": "2024-07-30T14:21:06+00:00",
       "lastSeen": "2024-07-30T14:23:16+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "cp-imap.pages.dev",
-      "url": "https://cp-imap.pages.dev/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2024-07-30T07:58:28+00:00",
-      "lastSeen": "2024-07-30T08:09:57+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
     }
   ]
 }
