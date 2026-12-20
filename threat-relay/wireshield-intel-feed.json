@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T01:58:03Z",
+  "generatedAt": "2026-12-20T07:39:43Z",
   "description": "WireShield trusted-intelligence relay for scams, hacks, exploited vulnerabilities, breaches, malware, data brokers, and unwanted software.",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-20T01:58:01Z",
+      "checkedAt": "2026-12-20T07:39:39Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -18,16 +18,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-20T01:58:01Z",
+      "checkedAt": "2026-12-20T07:39:39Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 41565,
-      "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-20T01:58:02Z",
+      "count": 41528,
+      "url": "https://data.phishtank.com/data/online-valid.json",
+      "checkedAt": "2026-12-20T07:39:41Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -36,7 +36,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-20T01:58:02Z",
+      "checkedAt": "2026-12-20T07:39:41Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -45,7 +45,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-20T01:58:02Z",
+      "checkedAt": "2026-12-20T07:39:42Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     },
     {
@@ -54,7 +54,7 @@
       "status": "failed",
       "count": 0,
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "checkedAt": "2026-12-20T01:58:02Z",
+      "checkedAt": "2026-12-20T07:39:42Z",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -63,7 +63,7 @@
       "status": "ok",
       "count": 1,
       "url": "https://www.cisa.gov/news.xml",
-      "checkedAt": "2026-12-20T01:58:02Z",
+      "checkedAt": "2026-12-20T07:39:42Z",
       "note": "RSS/news items imported."
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "count": 15,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "checkedAt": "2026-12-20T01:58:03Z",
+      "checkedAt": "2026-12-20T07:39:42Z",
       "note": "Recent exploited vulnerabilities imported."
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
-      "checkedAt": "2026-12-20T01:58:03Z",
+      "checkedAt": "2026-12-20T07:39:43Z",
       "note": "Recent critical CVEs imported."
     },
     {
@@ -90,7 +90,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "checkedAt": "2026-12-20T01:58:03Z",
+      "checkedAt": "2026-12-20T07:39:43Z",
       "note": "Recent breach catalog items imported."
     },
     {
@@ -99,7 +99,7 @@
       "status": "ok",
       "count": 3,
       "url": "local",
-      "checkedAt": "2026-12-20T01:58:03Z",
+      "checkedAt": "2026-12-20T07:39:43Z",
       "note": "Data broker, bloatware, and scam safety guidance added."
     }
   ],
@@ -337,6 +337,15 @@
       "note": "A command injection issue in Palo Alto Networks Cortex XSOAR CommonScripts Pack allows an unauthenticated attacker to execute arbitrary commands within the context of an integration container."
     },
     {
+      "title": "Nestlé",
+      "type": "data breach",
+      "source": "Have I Been Pwned breach catalog",
+      "url": "https://haveibeenpwned.com/api/v3/breaches",
+      "published": "2026-12-20T07:18:08Z",
+      "affectedAccounts": 1048287,
+      "note": "In December 2026, <a href=\"https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/\" target=\"_blank\" rel=\"noopener\">reports emerged of a data breach at Swiss food and beverage company Nestlé</a>. The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external guest accounts. The data included over 1M unique email addresses along with names, job titles, phone numbers"
+    },
+    {
       "title": "Fnatic",
       "type": "data breach",
       "source": "Have I Been Pwned breach catalog",
@@ -434,15 +443,6 @@
       "published": "2026-11-13T05:41:32Z",
       "affectedAccounts": 430557,
       "note": "In November 2026, <a href=\"https://www.europol.europa.eu/media-press/newsroom/news/64-million-victim-datasets-secured-in-international-operation-against-malware-networks\" target=\"_blank\" rel=\"noopener\">Europol and international law enforcement partners dismantled infrastructure supporting several malware operations</a>. Among them was CastleRAT, a remote access trojan (RAT) that enabled criminals to remotely control infected computers. Europol provided HIBP with 180k email addresses associated w"
-    },
-    {
-      "title": "YouHack",
-      "type": "data breach",
-      "source": "Have I Been Pwned breach catalog",
-      "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "published": "2026-11-11T07:29:19Z",
-      "affectedAccounts": 7160849,
-      "note": "In May 2013, the Russian-language hacking forum YouHack suffered a data breach <a href=\"https://cybernews.com/security/billions-passwords-credentials-leaked-mother-of-all-breaches/\" target=\"_blank\" rel=\"noopener\">that was later redistributed as part of a larger corpus of data</a>. The breach exposed 107k forum members' email addresses, usernames, IP addresses and MD5 password hashes, most of which were unsalted. Forum posts also contained email address and password pairs belonging to other victi"
     },
     {
       "title": "Data broker privacy watch",
