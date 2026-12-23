@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T16:33:57Z",
+  "generatedAt": "2026-12-23T21:30:47Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-23T16:33:54Z",
+      "checkedAt": "2026-12-23T21:30:44Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-23T16:33:54Z",
+      "checkedAt": "2026-12-23T21:30:44Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 40646,
+      "count": 40587,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-23T16:33:55Z",
+      "checkedAt": "2026-12-23T21:30:45Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-23T16:33:55Z",
+      "checkedAt": "2026-12-23T21:30:45Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-23T16:33:56Z",
+      "checkedAt": "2026-12-23T21:30:45Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -3881,6 +3881,17 @@
       "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
+      "domain": "wordpress-ionos-validation10102908.netlify.app",
+      "url": "http://wordpress-ionos-validation10102908.netlify.app/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-12-18T02:38:58+00:00",
+      "lastSeen": "2026-12-18T02:41:54+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "allegro.sdddde.sbs",
       "url": "http://allegro.sdddde.sbs",
       "type": "phishing",
@@ -4575,12 +4586,12 @@
     },
     {
       "domain": "myportal-user.com",
-      "url": "https://myportal-user.com/index.php",
+      "url": "https://myportal-user.com/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-17T16:27:57+00:00",
+      "firstSeen": "2026-12-17T16:28:06+00:00",
       "lastSeen": "2026-12-17T16:52:10+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -10834,12 +10845,12 @@
     },
     {
       "domain": "login.u8hip.com",
-      "url": "http://login.u8hip.com",
+      "url": "https://login.u8hip.com/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-14T13:11:49+00:00",
+      "firstSeen": "2026-12-14T13:11:50+00:00",
       "lastSeen": "2026-12-14T13:31:43+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -426579,7 +426590,7 @@
     },
     {
       "domain": "support---legderlive-us--learn.typedream.app",
-      "url": "https://support---legderlive-us--learn.typedream.app/",
+      "url": "http://support---legderlive-us--learn.typedream.app",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
@@ -454889,17 +454900,6 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-02-14T23:21:50+00:00",
       "lastSeen": "2026-02-14T23:32:31+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "wordpress-ionos-validation10102908.netlify.app",
-      "url": "https://wordpress-ionos-validation10102908.netlify.app/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-02-14T22:53:39+00:00",
-      "lastSeen": "2026-02-14T23:22:46+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
