@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T20:21:22Z",
+  "generatedAt": "2026-12-26T00:21:25Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,26 +11,26 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-25T20:21:18Z",
+      "checkedAt": "2026-12-26T00:21:22Z",
       "note": "Safe test-only block page entries added."
     },
     {
       "name": "OpenPhish community feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 297,
+      "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-25T20:21:19Z",
+      "checkedAt": "2026-12-26T00:21:22Z",
       "note": "Public phishing URL feed imported."
     },
     {
-      "name": "PhishTank public verified feed",
+      "name": "PhishTank",
       "category": "scam/phishing",
-      "status": "ok",
-      "count": 40081,
-      "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-25T20:21:20Z",
-      "note": "PhishTank verified-online phishing database imported."
+      "status": "failed",
+      "count": 0,
+      "url": "https://www.phishtank.com/developer_info.php",
+      "checkedAt": "2026-12-26T00:21:23Z",
+      "note": "https://data.phishtank.com/data/online-valid.json: HTTP 404; https://data.phishtank.com/data/online-valid.csv: HTTP 404"
     },
     {
       "name": "URLhaus malware feeds",
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-25T20:21:20Z",
+      "checkedAt": "2026-12-26T00:21:23Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-25T20:21:20Z",
+      "checkedAt": "2026-12-26T00:21:24Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -60,8 +60,74 @@
       "confidence": 99,
       "source": "Google Safe Browsing public test host",
       "firstSeen": "2026-06-26",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
+    },
+    {
+      "domain": "www.roblox.com.et",
+      "url": "https://www.roblox.com.et/users/7116649346/profile",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-05-26T17:09:50+00:00",
+      "lastSeen": "2026-12-26",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "roblox.com.kz",
+      "url": "https://roblox.com.kz/users/5278692712/profile",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-06-20T19:33:59+00:00",
+      "lastSeen": "2026-12-26",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "faecbook.vn",
+      "url": "https://faecbook.vn/yVzWkDeItAK?jpu&AqP",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-06-16T20:32:20+00:00",
+      "lastSeen": "2026-12-26",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "epicgtx.com",
+      "url": "http://epicgtx.com/plala-cgipage/jpn/sso.login/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-12-08T18:46:55+00:00",
+      "lastSeen": "2026-12-26",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "africanarealestate.com",
+      "url": "https://africanarealestate.com/.deu/nouha/web/next.php",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-11-19T08:59:11+00:00",
+      "lastSeen": "2026-12-26",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "nhhkl.blogspot.com",
+      "url": "https://nhhkl.blogspot.com/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2025-12-15T18:11:51+00:00",
+      "lastSeen": "2026-12-26",
+      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "btcchange24.sbs",
@@ -86,17 +152,6 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
-      "domain": "www.roblox.com.et",
-      "url": "https://www.roblox.com.et/users/2054860971/profile",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-05-26T17:09:50+00:00",
-      "lastSeen": "2026-12-25",
-      "note": "Imported automatically from OpenPhish community feed."
-    },
-    {
       "domain": "mfacebook.com.vn",
       "url": "http://mfacebook.com.vn/w6h7khmxto?1pW&SYX",
       "type": "phishing",
@@ -104,28 +159,6 @@
       "confidence": 95,
       "source": "OpenPhish community feed",
       "firstSeen": "2026-02-13T05:15:39+00:00",
-      "lastSeen": "2026-12-25",
-      "note": "Imported automatically from OpenPhish community feed."
-    },
-    {
-      "domain": "roblox.com.kz",
-      "url": "https://roblox.com.kz/users/5278692712/profile",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-06-20T19:33:59+00:00",
-      "lastSeen": "2026-12-25",
-      "note": "Imported automatically from OpenPhish community feed."
-    },
-    {
-      "domain": "faecbook.vn",
-      "url": "https://faecbook.vn/yVzWkDeItAK?jpu&AqP",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-06-16T20:32:20+00:00",
       "lastSeen": "2026-12-25",
       "note": "Imported automatically from OpenPhish community feed."
     },
@@ -21549,17 +21582,6 @@
     {
       "domain": "app.hotdelaszaeninea-dancopiaza.com",
       "url": "https://app.hotdelaszaeninea-dancopiaza.com/login/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-08T18:46:55+00:00",
-      "lastSeen": "2026-12-08T19:21:35+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "epicgtx.com",
-      "url": "http://epicgtx.com/plala-cgipage/jpn/sso.login/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
@@ -52609,17 +52631,6 @@
       "firstSeen": "2026-11-19T09:54:20+00:00",
       "lastSeen": "2026-11-19T15:21:37+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "africanarealestate.com",
-      "url": "https://africanarealestate.com/maro/captcha.php",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-19T08:59:11+00:00",
-      "lastSeen": "2026-11-19T15:11:40+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "allegrolokalnie.ogloszenie-2938265.site",
@@ -470169,17 +470180,6 @@
       "firstSeen": "2025-12-16T11:38:49+00:00",
       "lastSeen": "2025-12-20T00:32:10+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "nhhkl.blogspot.com",
-      "url": "https://nhhkl.blogspot.com/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2025-12-15T18:11:51+00:00",
-      "lastSeen": "2025-12-20T00:32:10+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "shreeengineeringindustries.com",
