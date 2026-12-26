@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T00:21:25Z",
+  "generatedAt": "2026-12-26T06:23:18Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-26T00:21:22Z",
+      "checkedAt": "2026-12-26T06:23:15Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,17 +20,17 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-26T00:21:22Z",
+      "checkedAt": "2026-12-26T06:23:15Z",
       "note": "Public phishing URL feed imported."
     },
     {
-      "name": "PhishTank",
+      "name": "PhishTank public verified feed",
       "category": "scam/phishing",
-      "status": "failed",
-      "count": 0,
-      "url": "https://www.phishtank.com/developer_info.php",
-      "checkedAt": "2026-12-26T00:21:23Z",
-      "note": "https://data.phishtank.com/data/online-valid.json: HTTP 404; https://data.phishtank.com/data/online-valid.csv: HTTP 404"
+      "status": "ok",
+      "count": 40018,
+      "url": "https://data.phishtank.com/data/online-valid.csv",
+      "checkedAt": "2026-12-26T06:23:16Z",
+      "note": "PhishTank verified-online phishing database imported."
     },
     {
       "name": "URLhaus malware feeds",
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-26T00:21:23Z",
+      "checkedAt": "2026-12-26T06:23:16Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-26T00:21:24Z",
+      "checkedAt": "2026-12-26T06:23:16Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -97,17 +97,6 @@
       "note": "Imported automatically from OpenPhish community feed."
     },
     {
-      "domain": "epicgtx.com",
-      "url": "http://epicgtx.com/plala-cgipage/jpn/sso.login/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-12-08T18:46:55+00:00",
-      "lastSeen": "2026-12-26",
-      "note": "Imported automatically from OpenPhish community feed."
-    },
-    {
       "domain": "africanarealestate.com",
       "url": "https://africanarealestate.com/.deu/nouha/web/next.php",
       "type": "phishing",
@@ -115,17 +104,6 @@
       "confidence": 95,
       "source": "OpenPhish community feed",
       "firstSeen": "2026-11-19T08:59:11+00:00",
-      "lastSeen": "2026-12-26",
-      "note": "Imported automatically from OpenPhish community feed."
-    },
-    {
-      "domain": "nhhkl.blogspot.com",
-      "url": "https://nhhkl.blogspot.com/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2025-12-15T18:11:51+00:00",
       "lastSeen": "2026-12-26",
       "note": "Imported automatically from OpenPhish community feed."
     },
@@ -21577,6 +21555,17 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-12-08T18:40:43+00:00",
       "lastSeen": "2026-12-08T19:31:37+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
+      "domain": "epicgtx.com",
+      "url": "http://epicgtx.com/plala-cgipage/jpn/sso.login/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-12-08T18:46:55+00:00",
+      "lastSeen": "2026-12-08T19:21:35+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -52633,6 +52622,17 @@
       "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
+      "domain": "eventfreefire.vercel.app",
+      "url": "https://eventfreefire.vercel.app",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-11-19T10:34:59+00:00",
+      "lastSeen": "2026-11-19T15:21:37+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "allegrolokalnie.ogloszenie-2938265.site",
       "url": "https://allegrolokalnie.ogloszenie-2938265.site/oferta/ps5-pro-2tb-nowa-konsola-c92e9903",
       "type": "phishing",
@@ -72046,17 +72046,6 @@
       "firstSeen": "2026-11-05T04:30:08+00:00",
       "lastSeen": "2026-11-05T08:41:32+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "eventfreefire.vercel.app",
-      "url": "https://eventfreefire.vercel.app/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-05T04:01:36+00:00",
-      "lastSeen": "2026-11-05T08:41:32+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "freefirekyc.vercel.app",
@@ -470157,6 +470146,17 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2025-11-26T13:54:16+00:00",
       "lastSeen": "2025-12-20T00:32:16+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
+      "domain": "nhhkl.blogspot.com",
+      "url": "https://nhhkl.blogspot.com/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2025-12-15T18:11:51+00:00",
+      "lastSeen": "2025-12-20T00:32:10+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
