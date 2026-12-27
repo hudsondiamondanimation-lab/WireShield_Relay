@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T14:45:58Z",
+  "generatedAt": "2026-12-27T19:12:19Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-27T14:45:55Z",
+      "checkedAt": "2026-12-27T19:12:16Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 273,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-27T14:45:55Z",
+      "checkedAt": "2026-12-27T19:12:16Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 39864,
+      "count": 39836,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-27T14:45:56Z",
+      "checkedAt": "2026-12-27T19:12:17Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-27T14:45:56Z",
+      "checkedAt": "2026-12-27T19:12:17Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-27T14:45:56Z",
+      "checkedAt": "2026-12-27T19:12:17Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -10207,7 +10207,7 @@
     },
     {
       "domain": "portal-moonpay-----cdn.gitbook.io",
-      "url": "https://portal-moonpay-----cdn.gitbook.io/en-us",
+      "url": "http://portal-moonpay-----cdn.gitbook.io/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
@@ -31811,12 +31811,12 @@
     },
     {
       "domain": "www.brt-sai.eu.cc",
-      "url": "https://www.brt-sai.eu.cc/it/",
+      "url": "https://www.brt-sai.eu.cc/it",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-03T07:20:32+00:00",
+      "firstSeen": "2026-12-03T07:20:33+00:00",
       "lastSeen": "2026-12-03T07:31:47+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
