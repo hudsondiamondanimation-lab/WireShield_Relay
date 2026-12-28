@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T10:17:56Z",
+  "generatedAt": "2026-12-28T20:53:53Z",
   "description": "WireShield trusted-intelligence relay for scams, hacks, exploited vulnerabilities, breaches, malware, data brokers, and unwanted software.",
   "sources": [
     {
@@ -9,25 +9,25 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-28T10:17:53Z",
+      "checkedAt": "2026-12-28T20:53:50Z",
       "note": "Safe test-only block page entries added."
     },
     {
       "name": "OpenPhish community feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 235,
+      "count": 219,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-28T10:17:53Z",
+      "checkedAt": "2026-12-28T20:53:50Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 39956,
+      "count": 40065,
       "url": "https://data.phishtank.com/data/online-valid.json",
-      "checkedAt": "2026-12-28T10:17:55Z",
+      "checkedAt": "2026-12-28T20:53:51Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -36,7 +36,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-28T10:17:55Z",
+      "checkedAt": "2026-12-28T20:53:51Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -45,7 +45,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-28T10:17:55Z",
+      "checkedAt": "2026-12-28T20:53:52Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     },
     {
@@ -54,7 +54,7 @@
       "status": "failed",
       "count": 0,
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "checkedAt": "2026-12-28T10:17:55Z",
+      "checkedAt": "2026-12-28T20:53:52Z",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -63,7 +63,7 @@
       "status": "ok",
       "count": 1,
       "url": "https://www.cisa.gov/news.xml",
-      "checkedAt": "2026-12-28T10:17:55Z",
+      "checkedAt": "2026-12-28T20:53:52Z",
       "note": "RSS/news items imported."
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "count": 15,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "checkedAt": "2026-12-28T10:17:55Z",
+      "checkedAt": "2026-12-28T20:53:53Z",
       "note": "Recent exploited vulnerabilities imported."
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
-      "checkedAt": "2026-12-28T10:17:56Z",
+      "checkedAt": "2026-12-28T20:53:53Z",
       "note": "Recent critical CVEs imported."
     },
     {
@@ -90,7 +90,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "checkedAt": "2026-12-28T10:17:56Z",
+      "checkedAt": "2026-12-28T20:53:53Z",
       "note": "Recent breach catalog items imported."
     },
     {
@@ -99,7 +99,7 @@
       "status": "ok",
       "count": 3,
       "url": "local",
-      "checkedAt": "2026-12-28T10:17:56Z",
+      "checkedAt": "2026-12-28T20:53:53Z",
       "note": "Data broker, bloatware, and scam safety guidance added."
     }
   ],
@@ -119,6 +119,30 @@
       "url": "https://www.cisa.gov/news.xml",
       "published": "Wed, 21 Oct 26 12:00:00 +0000",
       "note": ""
+    },
+    {
+      "title": "CVE-2026-152654: exploited vulnerability in SonicWall SMA1000 Appliances",
+      "type": "known exploited vulnerability / hack risk",
+      "source": "CISA Known Exploited Vulnerabilities catalog",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "published": "2026-12-28",
+      "note": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system."
+    },
+    {
+      "title": "CVE-2026-139968: exploited vulnerability in Six Apart Movable Type",
+      "type": "known exploited vulnerability / hack risk",
+      "source": "CISA Known Exploited Vulnerabilities catalog",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "published": "2026-12-28",
+      "note": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code."
+    },
+    {
+      "title": "CVE-2026-155261: exploited vulnerability in Rocket Software Rocket Terminal Emulator",
+      "type": "known exploited vulnerability / hack risk",
+      "source": "CISA Known Exploited Vulnerabilities catalog",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "published": "2026-12-28",
+      "note": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts."
     },
     {
       "title": "CVE-2026-156442: exploited vulnerability in Quantum CatDV",
@@ -217,30 +241,6 @@
       "note": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system."
     },
     {
-      "title": "CVE-2026-146857: exploited vulnerability in Mitel MiCollab",
-      "type": "known exploited vulnerability / hack risk",
-      "source": "CISA Known Exploited Vulnerabilities catalog",
-      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "published": "2026-12-18",
-      "note": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system."
-    },
-    {
-      "title": "CVE-2026-155117: exploited vulnerability in Mitel MiCollab",
-      "type": "known exploited vulnerability / hack risk",
-      "source": "CISA Known Exploited Vulnerabilities catalog",
-      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "published": "2026-12-18",
-      "note": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files."
-    },
-    {
-      "title": "CVE-2026-155111: exploited vulnerability in Mitel MiCollab",
-      "type": "known exploited vulnerability / hack risk",
-      "source": "CISA Known Exploited Vulnerabilities catalog",
-      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "published": "2026-12-18",
-      "note": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and di"
-    },
-    {
       "title": "CVE-2022-0080: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
@@ -273,68 +273,86 @@
       "note": "Improper Privilege Management vulnerability in SUSE Rancher allows Privilege Escalation. A failure in the update logic of Rancher's admission Webhook may lead to\n the misconfiguration of the Webhook. This component enforces validation\n rules and security checks before resources are admitted into the \nKubernetes cluster.\nThe issue only affects users that upgrade from 2.6.x or 2.7.x to 2.7.2. Users that did a fresh install of 2.7.2 (and did not follow an upgrade path) are not affected."
     },
     {
-      "title": "CVE-2023-24000: recently changed critical CVE",
+      "title": "CVE-2024-1739: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-24000",
-      "published": "2026-12-21T20:18:13.640",
-      "note": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in GamiPress gamipress allows SQL Injection.This issue affects GamiPress: from n/a through 2.5.7."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-1739",
+      "published": "2026-12-21T23:18:39.200",
+      "note": "lunary-ai/lunary is vulnerable to an authentication issue due to improper validation of email addresses during the signup process. Specifically, the server fails to treat email addresses as case insensitive, allowing the creation of multiple accounts with the same email address by varying the case of the email characters. For example, accounts for 'abc@gmail.com' and 'Abc@gmail.com' can both be created, leading to potential impersonation and confusion among users."
     },
     {
-      "title": "CVE-2023-24410: recently changed critical CVE",
+      "title": "CVE-2024-5982: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-24410",
-      "published": "2026-12-21T20:18:13.870",
-      "note": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Contact Form - WPManageNinja LLC Contact Form Plugin – Fastest Contact Form Builder Plugin for WordPress by Fluent Forms fluentform allows SQL Injection.This issue affects Contact Form Plugin – Fastest Contact Form Builder Plugin for WordPress by Fluent Forms: from n/a through 4.3.25."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-5982",
+      "published": "2026-12-21T23:18:56.163",
+      "note": "A path traversal vulnerability exists in the latest version of gaizhenbiao/chuanhuchatgpt. The vulnerability arises from unsanitized input handling in multiple features, including user upload, directory creation, and template loading. Specifically, the load_chat_history function in modules/models/base_model.py allows arbitrary file uploads, potentially leading to remote code execution (RCE). The get_history_names function in utils.py permits arbitrary directory creation. Additionally, the load_t"
     },
     {
-      "title": "CVE-2023-31212: recently changed critical CVE",
+      "title": "CVE-2024-7475: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31212",
-      "published": "2026-12-21T20:18:15.727",
-      "note": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in CRM Perks Database for Contact Form 7, WPforms, Elementor forms contact-form-entries allows SQL Injection.This issue affects Database for Contact Form 7, WPforms, Elementor forms: from n/a through 1.3.0."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-7475",
+      "published": "2026-12-21T23:18:56.453",
+      "note": "An improper access control vulnerability in lunary-ai/lunary version 1.3.2 allows an attacker to update the SAML configuration without authorization. This vulnerability can lead to manipulation of authentication processes, fraudulent login requests, and theft of user information. Appropriate access controls should be implemented to ensure that the SAML configuration can only be updated by authorized users."
     },
     {
-      "title": "CVE-2023-33927: recently changed critical CVE",
+      "title": "CVE-2021-3838: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-33927",
-      "published": "2026-12-21T20:18:18.167",
-      "note": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Themeisle Multiple Page Generator Plugin – MPG multiple-pages-generator-by-porthas allows SQL Injection.This issue affects Multiple Page Generator Plugin – MPG: from n/a through 3.3.19."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3838",
+      "published": "2026-12-21T23:18:18.660",
+      "note": "DomPDF before version 2.0.0 is vulnerable to PHAR deserialization due to a lack of checking on the protocol before passing it into the file_get_contents() function. An attacker who can upload files of any type to the server can pass in the phar:// protocol to unserialize the uploaded file and instantiate arbitrary PHP objects. This can lead to remote code execution, especially when DOMPdf is used with frameworks with documented POP chains like Laravel or vulnerable developer code."
     },
     {
-      "title": "CVE-2023-36508: recently changed critical CVE",
+      "title": "CVE-2021-3902: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-36508",
-      "published": "2026-12-21T20:18:19.353",
-      "note": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in BestWebSoft Contact Form to DB by BestWebSoft – Messages Database Plugin For WordPress contact-form-to-db allows SQL Injection.This issue affects Contact Form to DB by BestWebSoft – Messages Database Plugin For WordPress: from n/a through 1.7.1."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3902",
+      "published": "2026-12-21T23:18:18.840",
+      "note": "An improper restriction of external entities (XXE) vulnerability in dompdf/dompdf's SVG parser allows for Server-Side Request Forgery (SSRF) and deserialization attacks. This issue affects all versions prior to 2.0.0. The vulnerability can be exploited even if the isRemoteEnabled option is set to false. It allows attackers to perform SSRF, disclose internal image files, and cause PHAR deserialization attacks."
     },
     {
-      "title": "CVE-2022-47588: recently changed critical CVE",
+      "title": "CVE-2022-1884: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-47588",
-      "published": "2026-12-21T20:18:12.683",
-      "note": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Tips and Tricks HQ, Peter Petreski Simple Photo Gallery simple-photo-gallery allows SQL Injection.This issue affects Simple Photo Gallery: from n/a through v1.8.1."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1884",
+      "published": "2026-12-21T23:18:20.200",
+      "note": "A remote command execution vulnerability exists in gogs/gogs versions <=0.12.7 when deployed on a Windows server. The vulnerability arises due to improper validation of the `tree_path` parameter during file uploads. An attacker can set `tree_path=.git.` to upload a file into the .git directory, allowing them to write or rewrite the `.git/config` file. If the `core.sshCommand` is set, this can lead to remote command execution."
     },
     {
-      "title": "CVE-2023-34383: recently changed critical CVE",
+      "title": "CVE-2025-58068: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-34383",
-      "published": "2026-12-21T20:18:18.740",
-      "note": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in weDevs WP Project Manager wedevs-project-manager allows SQL Injection.This issue affects WP Project Manager: from n/a through 2.6.0."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-58068",
+      "published": "2026-12-23T15:18:16.620",
+      "note": "Eventlet is a concurrent networking library for Python. Prior to version 0.40.3, the Eventlet WSGI parser is vulnerable to HTTP Request Smuggling due to improper handling of HTTP trailer sections. This vulnerability could enable attackers to, bypass front-end security controls, launch targeted attacks against active site users, and poison web caches. This problem has been patched in Eventlet 0.40.3 by dropping trailers which is a breaking change if a backend behind eventlet.wsgi proxy requires t"
     },
     {
-      "title": "CVE-2023-41652: recently changed critical CVE",
+      "title": "CVE-2025-40604: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-41652",
-      "published": "2026-12-21T20:18:20.483",
-      "note": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in David F. Carr RSVPMaker rsvpmaker allows SQL Injection.This issue affects RSVPMaker: from n/a through 10.6.6."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-40604",
+      "published": "2026-12-28T18:24:50.200",
+      "note": "Download of Code Without Integrity Check Vulnerability in the SonicWall Email Security appliance loads root filesystem images without verifying signatures, allowing attackers with VMDK or datastore access to modify system files and gain persistent arbitrary code execution."
+    },
+    {
+      "title": "Leaked.cx",
+      "type": "data breach",
+      "source": "Have I Been Pwned breach catalog",
+      "url": "https://haveibeenpwned.com/api/v3/breaches",
+      "published": "2026-12-28T14:36:58Z",
+      "affectedAccounts": 327296,
+      "note": "In December 2026, the unreleased music forum <a href=\"https://x.com/DailyDarkWeb/status/2137531019930595331\" target=\"_blank\" rel=\"noopener\">Leaked.cx suffered a data breach</a> when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, IP addresses, geographic locations, bcrypt password hashes and private messages between members. In a <a href=\"https://leaked.cx/\" target=\"_blank\" rel=\"noopener\">statement "
+    },
+    {
+      "title": "Mouvement Réformateur",
+      "type": "data breach",
+      "source": "Have I Been Pwned breach catalog",
+      "url": "https://haveibeenpwned.com/api/v3/breaches",
+      "published": "2026-12-28T12:28:49Z",
+      "affectedAccounts": 57678,
+      "note": "On Christmas Day 2026, <a href=\"https://www.rtbf.be/article/le-mr-victime-d-un-piratage-des-hackers-affirment-avoir-publie-les-donnees-d-adherents-d-elus-et-de-clients-11834722\" target=\"_blank\" rel=\"noopener\">Belgian political party Mouvement Réformateur (MR) suffered a data breach</a>. A group calling itself GoonSec subsequently set up a dedicated website to widely disseminate the data. The breach impacted over 100k current and former party members, elected officials, supporters, event attendee"
     },
     {
       "title": "CCIJP",
@@ -425,24 +443,6 @@
       "published": "2026-11-29T23:50:14Z",
       "affectedAccounts": 137535,
       "note": "In November 2026, French sporting goods retailer <a href=\"https://frenchbreaches.com/alertes/decathlon-fuite-donnees-163000-clients-commandes-livraisons-mwsnl2jcqpydbdbuhw\" target=\"_blank\" rel=\"noopener\">Decathlon suffered a data breach at one of its external service providers</a>. The data was subsequently published to a popular hacking forum and contained 138k unique email addresses alongside names, phone numbers, physical addresses, order information and delivery details dating back to 2021. "
-    },
-    {
-      "title": "Bromcom",
-      "type": "data breach",
-      "source": "Have I Been Pwned breach catalog",
-      "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "published": "2026-11-23T06:36:04Z",
-      "affectedAccounts": 355051,
-      "note": "In September 2026, UK education software provider <a href=\"https://www.theregister.com/security/2026/10/06/legacy-sign-on-service-comes-back-to-bite-school-software-provider-bromcom/5301156\" target=\"_blank\" rel=\"noopener\">Bromcom suffered a data breach involving a legacy single sign-on (SSO) registration system</a>. The incident exposed 355k unique email addresses belonging to staff and pupils at UK schools, alongside SSO registration reference numbers. <a href=\"https://docs.bromcom.com/knowledg"
-    },
-    {
-      "title": "Too Lost",
-      "type": "data breach",
-      "source": "Have I Been Pwned breach catalog",
-      "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "published": "2026-11-20T19:17:16Z",
-      "affectedAccounts": 724323,
-      "note": "In November 2026, an unauthorised party claimed to have obtained data from the music distributor for independent artists, Too Lost. The data contained 724k unique email addresses belonging to artists, their collaborators and fans. Some records also contained bcrypt password hashes, while a small subset included partial credit card data (last 4 digits and card type), identity verification information (including dates of birth and, in some cases, passport, driver's licence or national ID numbers),"
     },
     {
       "title": "Data broker privacy watch",
