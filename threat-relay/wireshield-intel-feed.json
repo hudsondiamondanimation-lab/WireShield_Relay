@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T20:53:53Z",
+  "generatedAt": "2026-12-29T03:23:21Z",
   "description": "WireShield trusted-intelligence relay for scams, hacks, exploited vulnerabilities, breaches, malware, data brokers, and unwanted software.",
   "sources": [
     {
@@ -9,25 +9,25 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-28T20:53:50Z",
+      "checkedAt": "2026-12-29T03:23:18Z",
       "note": "Safe test-only block page entries added."
     },
     {
       "name": "OpenPhish community feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 219,
+      "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-28T20:53:50Z",
+      "checkedAt": "2026-12-29T03:23:18Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 40065,
-      "url": "https://data.phishtank.com/data/online-valid.json",
-      "checkedAt": "2026-12-28T20:53:51Z",
+      "count": 40133,
+      "url": "https://data.phishtank.com/data/online-valid.csv",
+      "checkedAt": "2026-12-29T03:23:19Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -36,7 +36,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-28T20:53:51Z",
+      "checkedAt": "2026-12-29T03:23:19Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -45,7 +45,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-28T20:53:52Z",
+      "checkedAt": "2026-12-29T03:23:19Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     },
     {
@@ -54,7 +54,7 @@
       "status": "failed",
       "count": 0,
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "checkedAt": "2026-12-28T20:53:52Z",
+      "checkedAt": "2026-12-29T03:23:20Z",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -63,7 +63,7 @@
       "status": "ok",
       "count": 1,
       "url": "https://www.cisa.gov/news.xml",
-      "checkedAt": "2026-12-28T20:53:52Z",
+      "checkedAt": "2026-12-29T03:23:20Z",
       "note": "RSS/news items imported."
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "count": 15,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "checkedAt": "2026-12-28T20:53:53Z",
+      "checkedAt": "2026-12-29T03:23:20Z",
       "note": "Recent exploited vulnerabilities imported."
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
-      "checkedAt": "2026-12-28T20:53:53Z",
+      "checkedAt": "2026-12-29T03:23:20Z",
       "note": "Recent critical CVEs imported."
     },
     {
@@ -90,7 +90,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "checkedAt": "2026-12-28T20:53:53Z",
+      "checkedAt": "2026-12-29T03:23:21Z",
       "note": "Recent breach catalog items imported."
     },
     {
@@ -99,7 +99,7 @@
       "status": "ok",
       "count": 3,
       "url": "local",
-      "checkedAt": "2026-12-28T20:53:53Z",
+      "checkedAt": "2026-12-29T03:23:21Z",
       "note": "Data broker, bloatware, and scam safety guidance added."
     }
   ],
@@ -109,7 +109,7 @@
       "type": "source-status",
       "source": "FTC consumer alerts",
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "published": "2026-12-28",
+      "published": "2026-12-29",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -241,14 +241,6 @@
       "note": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system."
     },
     {
-      "title": "CVE-2022-0080: recently changed critical CVE",
-      "type": "critical vulnerability / hack risk",
-      "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0080",
-      "published": "2026-12-21T23:18:20.000",
-      "note": "mruby is vulnerable to Heap-based Buffer Overflow"
-    },
-    {
       "title": "CVE-2022-20726: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
@@ -257,68 +249,12 @@
       "note": "Multiple vulnerabilities in the Cisco IOx application hosting environment on multiple Cisco platforms could allow an attacker to inject arbitrary commands into the underlying host operating system, execute arbitrary code on the underlying host operating system, install applications without being authenticated, or conduct a cross-site scripting (XSS) attack against a user of the affected software. For more information about these vulnerabilities, see the Details section of this advisory."
     },
     {
-      "title": "CVE-2022-2825: recently changed critical CVE",
+      "title": "CVE-2022-37454: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2825",
-      "published": "2026-12-22T00:19:44.020",
-      "note": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Kepware KEPServerEX 6.11.718.0. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of text encoding conversions. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of SYSTEM. Was ZDI-CAN-1"
-    },
-    {
-      "title": "CVE-2023-22651: recently changed critical CVE",
-      "type": "critical vulnerability / hack risk",
-      "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-22651",
-      "published": "2026-12-22T00:19:44.950",
-      "note": "Improper Privilege Management vulnerability in SUSE Rancher allows Privilege Escalation. A failure in the update logic of Rancher's admission Webhook may lead to\n the misconfiguration of the Webhook. This component enforces validation\n rules and security checks before resources are admitted into the \nKubernetes cluster.\nThe issue only affects users that upgrade from 2.6.x or 2.7.x to 2.7.2. Users that did a fresh install of 2.7.2 (and did not follow an upgrade path) are not affected."
-    },
-    {
-      "title": "CVE-2024-1739: recently changed critical CVE",
-      "type": "critical vulnerability / hack risk",
-      "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-1739",
-      "published": "2026-12-21T23:18:39.200",
-      "note": "lunary-ai/lunary is vulnerable to an authentication issue due to improper validation of email addresses during the signup process. Specifically, the server fails to treat email addresses as case insensitive, allowing the creation of multiple accounts with the same email address by varying the case of the email characters. For example, accounts for 'abc@gmail.com' and 'Abc@gmail.com' can both be created, leading to potential impersonation and confusion among users."
-    },
-    {
-      "title": "CVE-2024-5982: recently changed critical CVE",
-      "type": "critical vulnerability / hack risk",
-      "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-5982",
-      "published": "2026-12-21T23:18:56.163",
-      "note": "A path traversal vulnerability exists in the latest version of gaizhenbiao/chuanhuchatgpt. The vulnerability arises from unsanitized input handling in multiple features, including user upload, directory creation, and template loading. Specifically, the load_chat_history function in modules/models/base_model.py allows arbitrary file uploads, potentially leading to remote code execution (RCE). The get_history_names function in utils.py permits arbitrary directory creation. Additionally, the load_t"
-    },
-    {
-      "title": "CVE-2024-7475: recently changed critical CVE",
-      "type": "critical vulnerability / hack risk",
-      "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-7475",
-      "published": "2026-12-21T23:18:56.453",
-      "note": "An improper access control vulnerability in lunary-ai/lunary version 1.3.2 allows an attacker to update the SAML configuration without authorization. This vulnerability can lead to manipulation of authentication processes, fraudulent login requests, and theft of user information. Appropriate access controls should be implemented to ensure that the SAML configuration can only be updated by authorized users."
-    },
-    {
-      "title": "CVE-2021-3838: recently changed critical CVE",
-      "type": "critical vulnerability / hack risk",
-      "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3838",
-      "published": "2026-12-21T23:18:18.660",
-      "note": "DomPDF before version 2.0.0 is vulnerable to PHAR deserialization due to a lack of checking on the protocol before passing it into the file_get_contents() function. An attacker who can upload files of any type to the server can pass in the phar:// protocol to unserialize the uploaded file and instantiate arbitrary PHP objects. This can lead to remote code execution, especially when DOMPdf is used with frameworks with documented POP chains like Laravel or vulnerable developer code."
-    },
-    {
-      "title": "CVE-2021-3902: recently changed critical CVE",
-      "type": "critical vulnerability / hack risk",
-      "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3902",
-      "published": "2026-12-21T23:18:18.840",
-      "note": "An improper restriction of external entities (XXE) vulnerability in dompdf/dompdf's SVG parser allows for Server-Side Request Forgery (SSRF) and deserialization attacks. This issue affects all versions prior to 2.0.0. The vulnerability can be exploited even if the isRemoteEnabled option is set to false. It allows attackers to perform SSRF, disclose internal image files, and cause PHAR deserialization attacks."
-    },
-    {
-      "title": "CVE-2022-1884: recently changed critical CVE",
-      "type": "critical vulnerability / hack risk",
-      "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1884",
-      "published": "2026-12-21T23:18:20.200",
-      "note": "A remote command execution vulnerability exists in gogs/gogs versions <=0.12.7 when deployed on a Windows server. The vulnerability arises due to improper validation of the `tree_path` parameter during file uploads. An attacker can set `tree_path=.git.` to upload a file into the .git directory, allowing them to write or rewrite the `.git/config` file. If the `core.sshCommand` is set, this can lead to remote command execution."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-37454",
+      "published": "2026-12-28T21:18:05.493",
+      "note": "The Keccak XKCP SHA-3 reference implementation before fdc6fef has an integer overflow and resultant buffer overflow that allows attackers to execute arbitrary code or eliminate expected cryptographic properties. This occurs in the sponge function interface."
     },
     {
       "title": "CVE-2025-58068: recently changed critical CVE",
@@ -337,13 +273,77 @@
       "note": "Download of Code Without Integrity Check Vulnerability in the SonicWall Email Security appliance loads root filesystem images without verifying signatures, allowing attackers with VMDK or datastore access to modify system files and gain persistent arbitrary code execution."
     },
     {
+      "title": "CVE-2026-44815: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44815",
+      "published": "2026-12-29T02:27:31.873",
+      "note": "Stack-based buffer overflow in Windows DHCP Client allows an unauthorized attacker to elevate privileges over a network."
+    },
+    {
+      "title": "CVE-2026-37171: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-37171",
+      "published": "2026-12-23T17:18:27.277",
+      "note": "A lack of tenant separation in SuperTokens Inc. SuperTokens Core v6.0.0 to v11.4.0 allows an authenticated party in one tenant to access sessions, data, and endpoints of another tenant. NOTE: this is disputed by multiple parties because the SuperTokens threat model states \"SuperTokens Core is a backend component designed to run on a private, trusted network and to be accessed only by your application's own backend.\""
+    },
+    {
+      "title": "CVE-2026-128008: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128008",
+      "published": "2026-12-23T22:26:52.873",
+      "note": "Out-of-bounds read in Windows Internet Information Services allows an unauthorized attacker to execute code over a network."
+    },
+    {
+      "title": "CVE-2026-128142: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128142",
+      "published": "2026-12-23T22:23:50.583",
+      "note": "Heap-based buffer overflow in Windows Internet Information Services allows an unauthorized attacker to execute code over a network."
+    },
+    {
+      "title": "CVE-2026-133381: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133381",
+      "published": "2026-12-29T02:24:16.883",
+      "note": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network."
+    },
+    {
+      "title": "CVE-2026-133382: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133382",
+      "published": "2026-12-29T02:24:17.090",
+      "note": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network."
+    },
+    {
+      "title": "CVE-2026-133383: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133383",
+      "published": "2026-12-29T02:24:17.310",
+      "note": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network."
+    },
+    {
+      "title": "CVE-2026-133386: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133386",
+      "published": "2026-12-29T02:24:17.833",
+      "note": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network."
+    },
+    {
       "title": "Leaked.cx",
       "type": "data breach",
       "source": "Have I Been Pwned breach catalog",
       "url": "https://haveibeenpwned.com/api/v3/breaches",
       "published": "2026-12-28T14:36:58Z",
       "affectedAccounts": 327296,
-      "note": "In December 2026, the unreleased music forum <a href=\"https://x.com/DailyDarkWeb/status/2137531019930595331\" target=\"_blank\" rel=\"noopener\">Leaked.cx suffered a data breach</a> when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, IP addresses, geographic locations, bcrypt password hashes and private messages between members. In a <a href=\"https://leaked.cx/\" target=\"_blank\" rel=\"noopener\">statement "
+      "note": "In December 2026, the unreleased music forum <a href=\"https://x.com/DailyDarkWeb/status/2137531019930595331\" target=\"_blank\" rel=\"noopener\">Leaked.cx suffered a data breach</a> when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, geographic locations, bcrypt password hashes and private messages between members. In a <a href=\"https://leaked.cx/\" target=\"_blank\" rel=\"noopener\">statement announcing the"
     },
     {
       "title": "Mouvement Réformateur",
@@ -449,7 +449,7 @@
       "type": "data broker / privacy",
       "source": "WireShield guidance",
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "published": "2026-12-28",
+      "published": "2026-12-29",
       "note": "Recheck broker opt-out results every 30-90 days; many brokers repopulate data. Keep broker name, profile URL, date requested, and confirmation emails."
     },
     {
@@ -457,7 +457,7 @@
       "type": "bloatware / potentially unwanted software",
       "source": "Microsoft unwanted software evaluation criteria",
       "url": "https://learn.microsoft.com/en-us/unified-secops/criteria",
-      "published": "2026-12-28",
+      "published": "2026-12-29",
       "note": "Watch for software that changes browser settings, injects ads, bundles unwanted offers, hides removal paths, exaggerates cleanup claims, or uses misleading install prompts."
     },
     {
@@ -465,7 +465,7 @@
       "type": "remote-access scam",
       "source": "WireShield guidance from FTC/CISA-style scam prevention",
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "published": "2026-12-28",
+      "published": "2026-12-29",
       "note": "Treat unexpected requests to install AnyDesk, TeamViewer, UltraViewer, RustDesk, or ScreenConnect as high risk, especially when paired with refunds, bank warnings, crypto, or gift cards."
     }
   ]
