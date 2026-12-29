@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T03:23:21Z",
+  "generatedAt": "2026-12-29T11:26:29Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-29T03:23:18Z",
+      "checkedAt": "2026-12-29T11:26:26Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-29T03:23:18Z",
+      "checkedAt": "2026-12-29T11:26:26Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 40133,
+      "count": 40090,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-29T03:23:19Z",
+      "checkedAt": "2026-12-29T11:26:27Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-29T03:23:19Z",
+      "checkedAt": "2026-12-29T11:26:27Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-29T03:23:19Z",
+      "checkedAt": "2026-12-29T11:26:27Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -62,6 +62,17 @@
       "firstSeen": "2026-06-26",
       "lastSeen": "2026-12-29",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
+    },
+    {
+      "domain": "cutt.ly",
+      "url": "https://cutt.ly/7yZGCRCK",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-12-28T16:53:24+00:00",
+      "lastSeen": "2026-12-29T02:21:21+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "ln.run",
@@ -3992,12 +4003,12 @@
     },
     {
       "domain": "m-v-m-next.ellectrical.com",
-      "url": "https://m-v-m-next.ellectrical.com/belp4326788/kartya.php",
+      "url": "https://m-v-m-next.ellectrical.com/belp4326788/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-21T10:52:06+00:00",
+      "firstSeen": "2026-12-21T10:52:30+00:00",
       "lastSeen": "2026-12-28T02:11:32+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -7303,12 +7314,12 @@
     },
     {
       "domain": "vinted.18922v271n2.top",
-      "url": "http://vinted.18922v271n2.top",
+      "url": "http://vinted.18922v271n2.top/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-18T19:33:24+00:00",
+      "firstSeen": "2026-12-18T19:49:29+00:00",
       "lastSeen": "2026-12-19T17:31:49+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -45835,6 +45846,17 @@
       "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
+      "domain": "system.butudi.com",
+      "url": "https://system.butudi.com/ar24-reco/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-11-26T21:19:25+00:00",
+      "lastSeen": "2026-11-26T21:31:58+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "allegrolokalnie.pl-prywatnie897142.shop",
       "url": "https://allegrolokalnie.pl-prywatnie897142.shop",
       "type": "phishing",
@@ -51643,6 +51665,17 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
+      "domain": "bt-internet-mail-106245.weeblysite.com",
+      "url": "https://bt-internet-mail-106245.weeblysite.com",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-11-23T14:22:14+00:00",
+      "lastSeen": "2026-11-23T14:31:43+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "quick1ine80820.weeblysite.com",
       "url": "https://quick1ine80820.weeblysite.com",
       "type": "phishing",
@@ -53260,17 +53293,6 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
-      "domain": "system.butudi.com",
-      "url": "https://system.butudi.com/ar24-infos/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-21T23:17:42+00:00",
-      "lastSeen": "2026-11-21T23:21:31+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
       "domain": "allegrolokalnie.pl-httpsdigital738296.sbs",
       "url": "https://allegrolokalnie.pl-httpsdigital738296.sbs",
       "type": "phishing",
@@ -54479,17 +54501,6 @@
       "firstSeen": "2026-11-21T00:21:34+00:00",
       "lastSeen": "2026-11-21T00:31:47+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "cutt.ly",
-      "url": "http://cutt.ly/yreuyqT9",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-10-14T15:58:30+00:00",
-      "lastSeen": "2026-11-21",
-      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "allegrolokalnie.oferta-817831319.sbs",
@@ -64124,17 +64135,6 @@
       "confidence": 95,
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-11-14T06:23:23+00:00",
-      "lastSeen": "2026-11-14T15:02:04+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "bt-internet-mail-106245.weeblysite.com",
-      "url": "https://bt-internet-mail-106245.weeblysite.com/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-14T06:20:52+00:00",
       "lastSeen": "2026-11-14T15:02:04+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
