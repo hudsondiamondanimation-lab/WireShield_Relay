@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T11:26:29Z",
+  "generatedAt": "2026-12-29T18:59:18Z",
   "description": "WireShield trusted-intelligence relay for scams, hacks, exploited vulnerabilities, breaches, malware, data brokers, and unwanted software.",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-29T11:26:26Z",
+      "checkedAt": "2026-12-29T18:59:15Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -18,16 +18,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-29T11:26:26Z",
+      "checkedAt": "2026-12-29T18:59:15Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 40090,
+      "count": 40028,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-29T11:26:27Z",
+      "checkedAt": "2026-12-29T18:59:16Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -36,7 +36,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-29T11:26:27Z",
+      "checkedAt": "2026-12-29T18:59:16Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -45,7 +45,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-29T11:26:27Z",
+      "checkedAt": "2026-12-29T18:59:16Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     },
     {
@@ -54,7 +54,7 @@
       "status": "failed",
       "count": 0,
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "checkedAt": "2026-12-29T11:26:28Z",
+      "checkedAt": "2026-12-29T18:59:17Z",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -63,7 +63,7 @@
       "status": "ok",
       "count": 1,
       "url": "https://www.cisa.gov/news.xml",
-      "checkedAt": "2026-12-29T11:26:28Z",
+      "checkedAt": "2026-12-29T18:59:17Z",
       "note": "RSS/news items imported."
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "count": 15,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "checkedAt": "2026-12-29T11:26:28Z",
+      "checkedAt": "2026-12-29T18:59:17Z",
       "note": "Recent exploited vulnerabilities imported."
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
-      "checkedAt": "2026-12-29T11:26:28Z",
+      "checkedAt": "2026-12-29T18:59:17Z",
       "note": "Recent critical CVEs imported."
     },
     {
@@ -90,7 +90,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "checkedAt": "2026-12-29T11:26:29Z",
+      "checkedAt": "2026-12-29T18:59:18Z",
       "note": "Recent breach catalog items imported."
     },
     {
@@ -99,7 +99,7 @@
       "status": "ok",
       "count": 3,
       "url": "local",
-      "checkedAt": "2026-12-29T11:26:29Z",
+      "checkedAt": "2026-12-29T18:59:18Z",
       "note": "Data broker, bloatware, and scam safety guidance added."
     }
   ],
@@ -119,6 +119,38 @@
       "url": "https://www.cisa.gov/news.xml",
       "published": "Wed, 21 Oct 26 12:00:00 +0000",
       "note": ""
+    },
+    {
+      "title": "CVE-2026-161211: exploited vulnerability in Validator Nu.Validator",
+      "type": "known exploited vulnerability / hack risk",
+      "source": "CISA Known Exploited Vulnerabilities catalog",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "published": "2026-12-29",
+      "note": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service."
+    },
+    {
+      "title": "CVE-2026-52728: exploited vulnerability in pluginsGLPI GenericObject",
+      "type": "known exploited vulnerability / hack risk",
+      "source": "CISA Known Exploited Vulnerabilities catalog",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "published": "2026-12-29",
+      "note": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution."
+    },
+    {
+      "title": "CVE-2020-15175: exploited vulnerability in GLPI Project / Teclib GLPI",
+      "type": "known exploited vulnerability / hack risk",
+      "source": "CISA Known Exploited Vulnerabilities catalog",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "published": "2026-12-29",
+      "note": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials."
+    },
+    {
+      "title": "CVE-2026-149358: exploited vulnerability in CAREL boss Supervisors",
+      "type": "known exploited vulnerability / hack risk",
+      "source": "CISA Known Exploited Vulnerabilities catalog",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "published": "2026-12-29",
+      "note": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision."
     },
     {
       "title": "CVE-2026-152654: exploited vulnerability in SonicWall SMA1000 Appliances",
@@ -209,36 +241,12 @@
       "note": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
     },
     {
-      "title": "CVE-2026-146888: exploited vulnerability in Mitel MiCollab",
-      "type": "known exploited vulnerability / hack risk",
-      "source": "CISA Known Exploited Vulnerabilities catalog",
-      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "published": "2026-12-18",
-      "note": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input."
-    },
-    {
-      "title": "CVE-2026-146879: exploited vulnerability in Mitel MiCollab",
-      "type": "known exploited vulnerability / hack risk",
-      "source": "CISA Known Exploited Vulnerabilities catalog",
-      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "published": "2026-12-18",
-      "note": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata."
-    },
-    {
-      "title": "CVE-2026-146868: exploited vulnerability in Mitel MiCollab and MiVoice",
-      "type": "known exploited vulnerability / hack risk",
-      "source": "CISA Known Exploited Vulnerabilities catalog",
-      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "published": "2026-12-18",
-      "note": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modificati"
-    },
-    {
-      "title": "CVE-2026-146859: exploited vulnerability in Mitel MiCollab",
-      "type": "known exploited vulnerability / hack risk",
-      "source": "CISA Known Exploited Vulnerabilities catalog",
-      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "published": "2026-12-18",
-      "note": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system."
+      "title": "CVE-2019-0813: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-0813",
+      "published": "2026-12-29T18:49:08.717",
+      "note": "An elevation of privilege vulnerability exists when Windows Admin Center improperly impersonates operations in certain situations, aka 'Windows Admin Center Elevation of Privilege Vulnerability'."
     },
     {
       "title": "CVE-2020-15175: recently changed critical CVE",
@@ -281,60 +289,52 @@
       "note": "Download of Code Without Integrity Check Vulnerability in the SonicWall Email Security appliance loads root filesystem images without verifying signatures, allowing attackers with VMDK or datastore access to modify system files and gain persistent arbitrary code execution."
     },
     {
-      "title": "CVE-2026-44815: recently changed critical CVE",
+      "title": "CVE-2026-22855: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44815",
-      "published": "2026-12-29T02:27:31.873",
-      "note": "Stack-based buffer overflow in Windows DHCP Client allows an unauthorized attacker to elevate privileges over a network."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22855",
+      "published": "2026-12-29T15:18:24.017",
+      "note": "FreeRDP is a free implementation of the Remote Desktop Protocol. Prior to 3.20.1, a heap out-of-bounds read occurs in the smartcard SetAttrib path when cbAttrLen does not match the actual NDR buffer length. This vulnerability is fixed in 3.20.1."
     },
     {
-      "title": "CVE-2026-37171: recently changed critical CVE",
+      "title": "CVE-2026-22857: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-37171",
-      "published": "2026-12-23T17:18:27.277",
-      "note": "A lack of tenant separation in SuperTokens Inc. SuperTokens Core v6.0.0 to v11.4.0 allows an authenticated party in one tenant to access sessions, data, and endpoints of another tenant. NOTE: this is disputed by multiple parties because the SuperTokens threat model states \"SuperTokens Core is a backend component designed to run on a private, trusted network and to be accessed only by your application's own backend.\""
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22857",
+      "published": "2026-12-29T15:18:24.390",
+      "note": "FreeRDP is a free implementation of the Remote Desktop Protocol. Prior to 3.20.1, a heap use-after-free occurs in irp_thread_func because the IRP is freed by irp->Complete() and then accessed again on the error path. This vulnerability is fixed in 3.20.1."
     },
     {
-      "title": "CVE-2026-128008: recently changed critical CVE",
+      "title": "CVE-2026-25234: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128008",
-      "published": "2026-12-23T22:26:52.873",
-      "note": "Out-of-bounds read in Windows Internet Information Services allows an unauthorized attacker to execute code over a network."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25234",
+      "published": "2026-12-29T16:20:26.787",
+      "note": "PEAR is a framework and distribution system for reusable PHP components. Prior to version 1.33.0, a SQL injection vulnerability in category deletion can allow an attacker with access to the category manager workflow to inject SQL via a category id. This issue has been patched in version 1.33.0."
     },
     {
-      "title": "CVE-2026-128142: recently changed critical CVE",
+      "title": "CVE-2026-25236: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128142",
-      "published": "2026-12-23T22:23:50.583",
-      "note": "Heap-based buffer overflow in Windows Internet Information Services allows an unauthorized attacker to execute code over a network."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25236",
+      "published": "2026-12-29T16:20:26.960",
+      "note": "PEAR is a framework and distribution system for reusable PHP components. Prior to version 1.33.0, a SQL injection risk exists in karma queries due to unsafe literal substitution for an IN (...) list. This issue has been patched in version 1.33.0."
     },
     {
-      "title": "CVE-2026-133381: recently changed critical CVE",
+      "title": "CVE-2026-25238: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133381",
-      "published": "2026-12-29T02:24:16.883",
-      "note": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25238",
+      "published": "2026-12-29T16:20:27.087",
+      "note": "PEAR is a framework and distribution system for reusable PHP components. Prior to version 1.33.0, a SQL injection vulnerability in bug subscription deletion may allow attackers to inject SQL via a crafted email value. This issue has been patched in version 1.33.0."
     },
     {
-      "title": "CVE-2026-133382: recently changed critical CVE",
+      "title": "CVE-2026-30965: recently changed critical CVE",
       "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133382",
-      "published": "2026-12-29T02:24:17.090",
-      "note": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network."
-    },
-    {
-      "title": "CVE-2026-133383: recently changed critical CVE",
-      "type": "critical vulnerability / hack risk",
-      "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133383",
-      "published": "2026-12-29T02:24:17.310",
-      "note": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network."
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30965",
+      "published": "2026-12-29T17:19:48.267",
+      "note": "Parse Server is an open source backend that can be deployed to any infrastructure that can run Node.js. Prior to 9.5.2-alpha.8 and 8.6.21, a vulnerability in Parse Server's query handling allows an authenticated or unauthenticated attacker to exfiltrate session tokens of other users by exploiting the redirectClassNameForKey query parameter. Exfiltrated session tokens can be used to take over user accounts. The vulnerability requires the attacker to be able to create or update an object with a ne"
     },
     {
       "title": "Leaked.cx",
