@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T18:59:18Z",
+  "generatedAt": "2026-12-30T00:15:25Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-29T18:59:15Z",
+      "checkedAt": "2026-12-30T00:15:22Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-29T18:59:15Z",
+      "checkedAt": "2026-12-30T00:15:22Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 40028,
+      "count": 40016,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-29T18:59:16Z",
+      "checkedAt": "2026-12-30T00:15:23Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-29T18:59:16Z",
+      "checkedAt": "2026-12-30T00:15:24Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-29T18:59:16Z",
+      "checkedAt": "2026-12-30T00:15:24Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -60,7 +60,7 @@
       "confidence": 99,
       "source": "Google Safe Browsing public test host",
       "firstSeen": "2026-06-26",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "note": "Safe malware-warning test entry. Domain is blocked by WireShield when loaded."
     },
     {
@@ -6005,12 +6005,12 @@
     },
     {
       "domain": "allegrolokalnie.oferta52423.sbs",
-      "url": "http://allegrolokalnie.oferta52423.sbs",
+      "url": "http://allegrolokalnie.oferta52423.sbs/komputer-do-gier-z-karta-graficzna-rtx-5060-procesorem-ryzen-5-5600-16-gb-pamieci-ram-i-dyskiem-ssd-o-pojemnosci-512-gb/20202770",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-19T23:24:43+00:00",
+      "firstSeen": "2026-12-19T23:24:55+00:00",
       "lastSeen": "2026-12-19T23:31:55+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -445399,6 +445399,17 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
+      "domain": "salalatour.com",
+      "url": "https://salalatour.com//plala.or.jp/jpn/webmai1/index.php",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-03-18T06:29:33+00:00",
+      "lastSeen": "2026-03-23T10:02:59+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "allegro.pl-oferta59325.sbs",
       "url": "http://allegro.pl-oferta59325.sbs",
       "type": "phishing",
@@ -446837,17 +446848,6 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-03-19T12:09:37+00:00",
       "lastSeen": "2026-03-19T12:32:11+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "salalatour.com",
-      "url": "https://salalatour.com//updateplala.or.jp/jpn/webmai1/index.php",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-03-16T05:04:38+00:00",
-      "lastSeen": "2026-03-19T12:22:02+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
