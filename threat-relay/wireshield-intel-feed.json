@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T06:38:32Z",
+  "generatedAt": "2026-12-30T14:41:46Z",
   "description": "WireShield trusted-intelligence relay for scams, hacks, exploited vulnerabilities, breaches, malware, data brokers, and unwanted software.",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-30T06:38:29Z",
+      "checkedAt": "2026-12-30T14:41:43Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -18,16 +18,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-30T06:38:29Z",
+      "checkedAt": "2026-12-30T14:41:43Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 39968,
-      "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-30T06:38:30Z",
+      "count": 39934,
+      "url": "https://data.phishtank.com/data/online-valid.json",
+      "checkedAt": "2026-12-30T14:41:45Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -36,7 +36,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-30T06:38:30Z",
+      "checkedAt": "2026-12-30T14:41:45Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -45,7 +45,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-30T06:38:30Z",
+      "checkedAt": "2026-12-30T14:41:45Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     },
     {
@@ -54,7 +54,7 @@
       "status": "failed",
       "count": 0,
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "checkedAt": "2026-12-30T06:38:30Z",
+      "checkedAt": "2026-12-30T14:41:45Z",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -63,7 +63,7 @@
       "status": "ok",
       "count": 1,
       "url": "https://www.cisa.gov/news.xml",
-      "checkedAt": "2026-12-30T06:38:31Z",
+      "checkedAt": "2026-12-30T14:41:45Z",
       "note": "RSS/news items imported."
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "count": 15,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "checkedAt": "2026-12-30T06:38:31Z",
+      "checkedAt": "2026-12-30T14:41:46Z",
       "note": "Recent exploited vulnerabilities imported."
     },
     {
@@ -81,7 +81,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
-      "checkedAt": "2026-12-30T06:38:32Z",
+      "checkedAt": "2026-12-30T14:41:46Z",
       "note": "Recent critical CVEs imported."
     },
     {
@@ -90,7 +90,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "checkedAt": "2026-12-30T06:38:32Z",
+      "checkedAt": "2026-12-30T14:41:46Z",
       "note": "Recent breach catalog items imported."
     },
     {
@@ -99,7 +99,7 @@
       "status": "ok",
       "count": 3,
       "url": "local",
-      "checkedAt": "2026-12-30T06:38:32Z",
+      "checkedAt": "2026-12-30T14:41:46Z",
       "note": "Data broker, bloatware, and scam safety guidance added."
     }
   ],
@@ -337,6 +337,15 @@
       "note": "PEAR is a framework and distribution system for reusable PHP components. Prior to version 1.33.0, a SQL injection vulnerability in category deletion can allow an attacker with access to the category manager workflow to inject SQL via a category id. This issue has been patched in version 1.33.0."
     },
     {
+      "title": "Vail Resorts",
+      "type": "data breach",
+      "source": "Have I Been Pwned breach catalog",
+      "url": "https://haveibeenpwned.com/api/v3/breaches",
+      "published": "2026-12-30T14:30:42Z",
+      "affectedAccounts": 8945406,
+      "note": "In December 2026, <a href=\"https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach/\" target=\"_blank\" rel=\"noopener\">ski resort operator Vail Resorts confirmed a data breach</a>. The company had been named by the Inception extortion group, which subsequently published the data on its leak site. The breach exposed 8.9M unique email addresses. Other data varied by individual and included names, contact details, dates of birth, survey re"
+    },
+    {
       "title": "Leaked.cx",
       "type": "data breach",
       "source": "Have I Been Pwned breach catalog",
@@ -434,15 +443,6 @@
       "published": "2026-12-02T05:03:09Z",
       "affectedAccounts": 576724,
       "note": "In November 2026, <a href=\"https://frenchbreaches.com/alertes/arte-tv-fuite-donnees-membres-inscrits-emails-comptes-mwci00v7k0eq5jt966i\" target=\"_blank\" rel=\"noopener\">data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum</a>. The data included 577k unique email addresses, with approximately 20% of the addresses appearing alongside the owner's name. <a href=\"https://faq.arte.tv/hc/en-gb/articles/31899590576924-Cyberattack-information-as"
-    },
-    {
-      "title": "Decathlon",
-      "type": "data breach",
-      "source": "Have I Been Pwned breach catalog",
-      "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "published": "2026-11-29T23:50:14Z",
-      "affectedAccounts": 137535,
-      "note": "In November 2026, French sporting goods retailer <a href=\"https://frenchbreaches.com/alertes/decathlon-fuite-donnees-163000-clients-commandes-livraisons-mwsnl2jcqpydbdbuhw\" target=\"_blank\" rel=\"noopener\">Decathlon suffered a data breach at one of its external service providers</a>. The data was subsequently published to a popular hacking forum and contained 138k unique email addresses alongside names, phone numbers, physical addresses, order information and delivery details dating back to 2021. "
     },
     {
       "title": "Data broker privacy watch",
