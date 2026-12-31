@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T01:27:49Z",
+  "generatedAt": "2026-12-31T08:22:20Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2026-12-31T01:27:45Z",
+      "checkedAt": "2026-12-31T08:22:17Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,17 +20,17 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2026-12-31T01:27:45Z",
+      "checkedAt": "2026-12-31T08:22:17Z",
       "note": "Public phishing URL feed imported."
     },
     {
-      "name": "PhishTank public verified feed",
+      "name": "PhishTank",
       "category": "scam/phishing",
-      "status": "ok",
-      "count": 39857,
-      "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2026-12-31T01:27:47Z",
-      "note": "PhishTank verified-online phishing database imported."
+      "status": "failed",
+      "count": 0,
+      "url": "https://www.phishtank.com/developer_info.php",
+      "checkedAt": "2026-12-31T08:22:18Z",
+      "note": "https://data.phishtank.com/data/online-valid.json: HTTP 404; https://data.phishtank.com/data/online-valid.csv: HTTP 404"
     },
     {
       "name": "URLhaus malware feeds",
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2026-12-31T01:27:47Z",
+      "checkedAt": "2026-12-31T08:22:18Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2026-12-31T01:27:48Z",
+      "checkedAt": "2026-12-31T08:22:18Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -71,6 +71,116 @@
       "confidence": 95,
       "source": "OpenPhish community feed",
       "firstSeen": "2026-05-26T17:09:50+00:00",
+      "lastSeen": "2026-12-31",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "trustwallet.com-acc.cc",
+      "url": "https://trustwallet.com-acc.cc/Assets.html",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-12-27T14:10:35+00:00",
+      "lastSeen": "2026-12-31",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "trustwallet.com-security.vip",
+      "url": "http://trustwallet.com-security.vip/Staking.html",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-12-27T04:24:00+00:00",
+      "lastSeen": "2026-12-31",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "app-facebook.vercel.app",
+      "url": "http://app-facebook.vercel.app/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-12-13T00:10:26+00:00",
+      "lastSeen": "2026-12-31",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "www.meraksoul.com",
+      "url": "http://www.meraksoul.com/docv/Adobe_Installer.html",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-12-10T06:29:48+00:00",
+      "lastSeen": "2026-12-31",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "dhl-express-dev.firebaseapp.com",
+      "url": "http://dhl-express-dev.firebaseapp.com/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-12-10T00:39:37+00:00",
+      "lastSeen": "2026-12-31",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "metamask-wallet.vercel.app",
+      "url": "http://metamask-wallet.vercel.app/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-12-10T00:36:48+00:00",
+      "lastSeen": "2026-12-31",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "boost-coinbase-verify.web.app",
+      "url": "http://boost-coinbase-verify.web.app/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-11-22T03:27:24+00:00",
+      "lastSeen": "2026-12-31",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "coinbase-connetct.vercel.app",
+      "url": "http://coinbase-connetct.vercel.app/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-10-14T17:21:08+00:00",
+      "lastSeen": "2026-12-31",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "facebookctf.vercel.app",
+      "url": "http://facebookctf.vercel.app/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-09-28T02:12:48+00:00",
+      "lastSeen": "2026-12-31",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "netflixbymanoj.vercel.app",
+      "url": "http://netflixbymanoj.vercel.app/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-05-09T22:48:53+00:00",
       "lastSeen": "2026-12-31",
       "note": "Imported automatically from OpenPhish community feed."
     },
@@ -3067,17 +3177,6 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
-      "domain": "trustwallet.com-acc.cc",
-      "url": "https://trustwallet.com-acc.cc/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-27T14:10:35+00:00",
-      "lastSeen": "2026-12-28T23:11:18+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
       "domain": "allegro.f492b3607ab6314f11cf982dc60019d0.xyz",
       "url": "https://allegro.f492b3607ab6314f11cf982dc60019d0.xyz/",
       "type": "phishing",
@@ -3350,17 +3449,6 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-12-27T04:25:53+00:00",
       "lastSeen": "2026-12-28T21:41:23+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "trustwallet.com-security.vip",
-      "url": "https://trustwallet.com-security.vip/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-27T04:24:00+00:00",
-      "lastSeen": "2026-12-28T21:31:25+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -21294,17 +21382,6 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
-      "domain": "app-facebook.vercel.app",
-      "url": "https://app-facebook.vercel.app/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-13T00:10:26+00:00",
-      "lastSeen": "2026-12-13T00:21:34+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
       "domain": "updatedmailingonanotherlevel.weebly.com",
       "url": "https://updatedmailingonanotherlevel.weebly.com/",
       "type": "phishing",
@@ -26849,17 +26926,6 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
-      "domain": "www.meraksoul.com",
-      "url": "https://www.meraksoul.com/docv/Adobe_Installer.html",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-10T06:29:48+00:00",
-      "lastSeen": "2026-12-10T06:31:40+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
       "domain": "eprime-relation-facture.com",
       "url": "https://eprime-relation-facture.com/accueil.php",
       "type": "phishing",
@@ -27000,28 +27066,6 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-12-10T00:41:12+00:00",
       "lastSeen": "2026-12-10T00:51:31+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "dhl-express-dev.firebaseapp.com",
-      "url": "https://dhl-express-dev.firebaseapp.com/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-10T00:39:37+00:00",
-      "lastSeen": "2026-12-10T00:51:31+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "metamask-wallet.vercel.app",
-      "url": "https://metamask-wallet.vercel.app/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-10T00:36:48+00:00",
-      "lastSeen": "2026-12-10T00:41:42+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -56645,17 +56689,6 @@
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-11-22T03:46:21+00:00",
       "lastSeen": "2026-11-22T03:51:42+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "boost-coinbase-verify.web.app",
-      "url": "https://boost-coinbase-verify.web.app/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-22T03:27:24+00:00",
-      "lastSeen": "2026-11-22T03:31:47+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -107930,17 +107963,6 @@
       "note": "Imported automatically from PhishTank verified-online feed."
     },
     {
-      "domain": "coinbase-connetct.vercel.app",
-      "url": "https://coinbase-connetct.vercel.app/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-10-14T17:21:08+00:00",
-      "lastSeen": "2026-10-14T17:41:35+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
       "domain": "site-3jui6rx82.godaddysites.com",
       "url": "https://site-3jui6rx82.godaddysites.com/",
       "type": "phishing",
@@ -126428,17 +126450,6 @@
       "confidence": 95,
       "source": "PhishTank public verified feed",
       "firstSeen": "2026-09-28T02:11:16+00:00",
-      "lastSeen": "2026-09-28T02:21:18+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "facebookctf.vercel.app",
-      "url": "https://facebookctf.vercel.app/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-09-28T02:12:48+00:00",
       "lastSeen": "2026-09-28T02:21:18+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -385018,17 +385029,6 @@
       "firstSeen": "2026-05-09T22:55:01+00:00",
       "lastSeen": "2026-05-09T23:03:06+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "netflixbymanoj.vercel.app",
-      "url": "https://netflixbymanoj.vercel.app/",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-05-09T22:48:53+00:00",
-      "lastSeen": "2026-05-09T22:52:17+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "allegrolokalnie.pl55927954.lat",
