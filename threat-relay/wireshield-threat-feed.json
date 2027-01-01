@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T02:41:51Z",
+  "generatedAt": "2027-01-01T10:17:40Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2027-01-01T02:41:47Z",
+      "checkedAt": "2027-01-01T10:17:37Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2027-01-01T02:41:47Z",
+      "checkedAt": "2027-01-01T10:17:37Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 39760,
+      "count": 39747,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2027-01-01T02:41:49Z",
+      "checkedAt": "2027-01-01T10:17:39Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2027-01-01T02:41:49Z",
+      "checkedAt": "2027-01-01T10:17:39Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2027-01-01T02:41:49Z",
+      "checkedAt": "2027-01-01T10:17:39Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -1594,12 +1594,12 @@
     },
     {
       "domain": "ojig.eu.cc",
-      "url": "https://ojig.eu.cc/",
+      "url": "https://ojig.eu.cc/H0w81YA72iDLV2fe",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-30T07:06:01+00:00",
+      "firstSeen": "2026-12-30T07:07:23+00:00",
       "lastSeen": "2026-12-30T07:11:26+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -3739,12 +3739,12 @@
     },
     {
       "domain": "condemned-harlequin-wnl5ees4.edgeone.dev",
-      "url": "https://condemned-harlequin-wnl5ees4.edgeone.dev/home",
+      "url": "https://condemned-harlequin-wnl5ees4.edgeone.dev/account-center",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-28T12:39:45+00:00",
+      "firstSeen": "2026-12-28T12:40:38+00:00",
       "lastSeen": "2026-12-29T01:41:46+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -8700,12 +8700,12 @@
     },
     {
       "domain": "m-v-m-next.ellectrical.com",
-      "url": "https://m-v-m-next.ellectrical.com/belp4326788/",
+      "url": "https://m-v-m-next.ellectrical.com/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-21T10:52:30+00:00",
+      "firstSeen": "2026-12-21T10:53:58+00:00",
       "lastSeen": "2026-12-28T02:11:32+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -35100,12 +35100,12 @@
     },
     {
       "domain": "allegrolokalnie.juzone.cfd",
-      "url": "http://allegrolokalnie.juzone.cfd",
+      "url": "http://allegrolokalnie.juzone.cfd/op78vukenb",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-06T12:34:31+00:00",
+      "firstSeen": "2026-12-06T12:34:44+00:00",
       "lastSeen": "2026-12-07T09:41:44+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
