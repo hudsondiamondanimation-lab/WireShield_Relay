@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T10:17:40Z",
+  "generatedAt": "2027-01-01T18:18:10Z",
   "maintainer": "hudsondiamondanimation-lab/WireShield_Relay",
   "description": "WireShield global relay feed. Public JSON used by the browser extension and desktop app for reviewed dangerous-site updates.",
   "policy": "Trusted feeds are imported automatically. User reports require the approved-threat label before inclusion.",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2027-01-01T10:17:37Z",
+      "checkedAt": "2027-01-01T18:18:04Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -20,16 +20,16 @@
       "status": "ok",
       "count": 300,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2027-01-01T10:17:37Z",
+      "checkedAt": "2027-01-01T18:18:04Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 39747,
+      "count": 39688,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2027-01-01T10:17:39Z",
+      "checkedAt": "2027-01-01T18:18:05Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -38,7 +38,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2027-01-01T10:17:39Z",
+      "checkedAt": "2027-01-01T18:18:05Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2027-01-01T10:17:39Z",
+      "checkedAt": "2027-01-01T18:18:06Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     }
   ],
@@ -82,6 +82,17 @@
       "confidence": 95,
       "source": "OpenPhish community feed",
       "firstSeen": "2026-12-09T11:11:56+00:00",
+      "lastSeen": "2027-01-01",
+      "note": "Imported automatically from OpenPhish community feed."
+    },
+    {
+      "domain": "sp11ct-felnor-biz8-tarsik-velmor.pages.dev",
+      "url": "https://sp11ct-felnor-biz8-tarsik-velmor.pages.dev/appeals/submit-appeal-form/return/",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "OpenPhish community feed",
+      "firstSeen": "2026-08-02T18:52:27+00:00",
       "lastSeen": "2027-01-01",
       "note": "Imported automatically from OpenPhish community feed."
     },
@@ -373,7 +384,7 @@
     },
     {
       "domain": "apply21.gacareertalent.com",
-      "url": "https://apply21.gacareertalent.com/",
+      "url": "http://apply21.gacareertalent.com",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
@@ -3585,7 +3596,7 @@
     },
     {
       "domain": "connect-pages-corteva.pages.dev",
-      "url": "https://connect-pages-corteva.pages.dev/",
+      "url": "http://connect-pages-corteva.pages.dev",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
@@ -13925,13 +13936,13 @@
     },
     {
       "domain": "mrelay-tracks-colis48.com",
-      "url": "https://mrelay-tracks-colis48.com/antibot/captcha.php",
+      "url": "https://mrelay-tracks-colis48.com/",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-17T17:39:58+00:00",
-      "lastSeen": "2026-12-17T17:41:52+00:00",
+      "firstSeen": "2026-12-17T17:40:12+00:00",
+      "lastSeen": "2026-12-17T17:51:49+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
@@ -16861,6 +16872,17 @@
       "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
+      "domain": "qomirel.shop",
+      "url": "https://qomirel.shop/pro/index.html",
+      "type": "phishing",
+      "reports": 1,
+      "confidence": 95,
+      "source": "PhishTank public verified feed",
+      "firstSeen": "2026-12-16T08:20:35+00:00",
+      "lastSeen": "2026-12-16T08:31:51+00:00",
+      "note": "Imported automatically from PhishTank public CSV feed."
+    },
+    {
       "domain": "pp.fixonget.com",
       "url": "https://pp.fixonget.com/us/webapps/mpp/country-worldwide",
       "type": "phishing",
@@ -18982,17 +19004,6 @@
       "firstSeen": "2026-12-15T07:39:59+00:00",
       "lastSeen": "2026-12-15T07:51:39+00:00",
       "note": "Imported automatically from PhishTank verified-online feed."
-    },
-    {
-      "domain": "qomirel.shop",
-      "url": "https://qomirel.shop/ric/index.html",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-15T07:37:52+00:00",
-      "lastSeen": "2026-12-15T07:41:38+00:00",
-      "note": "Imported automatically from PhishTank public CSV feed."
     },
     {
       "domain": "regular-fatturadomin1100980.pyla.com.co",
@@ -43449,12 +43460,12 @@
     },
     {
       "domain": "je-partage.online",
-      "url": "https://je-partage.online/fr/btp",
+      "url": "https://je-partage.online/fr/med/sasson-invit",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-12-01T19:30:18+00:00",
+      "firstSeen": "2026-12-01T19:32:19+00:00",
       "lastSeen": "2026-12-01T19:41:51+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
@@ -48506,17 +48517,6 @@
       "firstSeen": "2026-11-28T01:55:02+00:00",
       "lastSeen": "2026-11-28T02:02:16+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
-    },
-    {
-      "domain": "sp11ct-felnor-biz8-tarsik-velmor.pages.dev",
-      "url": "https://sp11ct-felnor-biz8-tarsik-velmor.pages.dev/__vprt/tick?k=st",
-      "type": "phishing",
-      "reports": 1,
-      "confidence": 95,
-      "source": "OpenPhish community feed",
-      "firstSeen": "2026-08-02T18:52:27+00:00",
-      "lastSeen": "2026-11-28",
-      "note": "Imported automatically from OpenPhish community feed."
     },
     {
       "domain": "allegro.oferta-3192.sbs",
@@ -53954,12 +53954,12 @@
     },
     {
       "domain": "information-eprime.com",
-      "url": "https://information-eprime.com/?campaign=xyptscps.com",
+      "url": "https://information-eprime.com/index.php",
       "type": "phishing",
       "reports": 1,
       "confidence": 95,
       "source": "PhishTank public verified feed",
-      "firstSeen": "2026-11-24T19:03:46+00:00",
+      "firstSeen": "2026-11-24T19:04:20+00:00",
       "lastSeen": "2026-11-24T19:11:39+00:00",
       "note": "Imported automatically from PhishTank public CSV feed."
     },
