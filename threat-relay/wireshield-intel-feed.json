@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T04:27:30Z",
+  "generatedAt": "2027-01-02T11:40:33Z",
   "description": "WireShield trusted-intelligence relay for scams, hacks, exploited vulnerabilities, breaches, malware, data brokers, and unwanted software.",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "status": "ok",
       "count": 2,
       "url": "https://testsafebrowsing.appspot.com/",
-      "checkedAt": "2027-01-02T04:26:53Z",
+      "checkedAt": "2027-01-02T11:40:29Z",
       "note": "Safe test-only block page entries added."
     },
     {
@@ -18,16 +18,16 @@
       "status": "ok",
       "count": 251,
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
-      "checkedAt": "2027-01-02T04:26:53Z",
+      "checkedAt": "2027-01-02T11:40:29Z",
       "note": "Public phishing URL feed imported."
     },
     {
       "name": "PhishTank public verified feed",
       "category": "scam/phishing",
       "status": "ok",
-      "count": 39589,
+      "count": 39536,
       "url": "https://data.phishtank.com/data/online-valid.csv",
-      "checkedAt": "2027-01-02T04:26:53Z",
+      "checkedAt": "2027-01-02T11:40:30Z",
       "note": "PhishTank verified-online phishing database imported."
     },
     {
@@ -36,7 +36,7 @@
       "status": "skipped",
       "count": 0,
       "url": "https://urlhaus.abuse.ch/api/",
-      "checkedAt": "2027-01-02T04:26:54Z",
+      "checkedAt": "2027-01-02T11:40:30Z",
       "note": "https://urlhaus.abuse.ch/downloads/csv_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/text_recent/: HTTP 410; https://urlhaus.abuse.ch/downloads/hostfile/: HTTP 410"
     },
     {
@@ -45,7 +45,7 @@
       "status": "ok",
       "count": 0,
       "url": "GitHub API",
-      "checkedAt": "2027-01-02T04:26:54Z",
+      "checkedAt": "2027-01-02T11:40:30Z",
       "note": "Only issues labeled approved-threat are added to the global feed."
     },
     {
@@ -54,7 +54,7 @@
       "status": "failed",
       "count": 0,
       "url": "https://consumer.ftc.gov/consumer-alerts",
-      "checkedAt": "2027-01-02T04:26:54Z",
+      "checkedAt": "2027-01-02T11:40:31Z",
       "note": "HTTP Error 403: Forbidden"
     },
     {
@@ -63,7 +63,7 @@
       "status": "ok",
       "count": 1,
       "url": "https://www.cisa.gov/news.xml",
-      "checkedAt": "2027-01-02T04:26:54Z",
+      "checkedAt": "2027-01-02T11:40:31Z",
       "note": "RSS/news items imported."
     },
     {
@@ -72,17 +72,17 @@
       "status": "ok",
       "count": 15,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "checkedAt": "2027-01-02T04:26:54Z",
+      "checkedAt": "2027-01-02T11:40:31Z",
       "note": "Recent exploited vulnerabilities imported."
     },
     {
       "name": "NVD CVE API",
       "category": "hacks/vulnerabilities",
-      "status": "failed",
-      "count": 0,
+      "status": "ok",
+      "count": 12,
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
-      "checkedAt": "2027-01-02T04:27:29Z",
-      "note": "The read operation timed out"
+      "checkedAt": "2027-01-02T11:40:32Z",
+      "note": "Recent critical CVEs imported."
     },
     {
       "name": "Have I Been Pwned breach catalog",
@@ -90,7 +90,7 @@
       "status": "ok",
       "count": 12,
       "url": "https://haveibeenpwned.com/api/v3/breaches",
-      "checkedAt": "2027-01-02T04:27:30Z",
+      "checkedAt": "2027-01-02T11:40:33Z",
       "note": "Recent breach catalog items imported."
     },
     {
@@ -99,7 +99,7 @@
       "status": "ok",
       "count": 3,
       "url": "local",
-      "checkedAt": "2027-01-02T04:27:30Z",
+      "checkedAt": "2027-01-02T11:40:33Z",
       "note": "Data broker, bloatware, and scam safety guidance added."
     }
   ],
@@ -241,12 +241,100 @@
       "note": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code."
     },
     {
-      "title": "NVD CVE API unavailable",
-      "type": "source-status",
+      "title": "CVE-2018-8529: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
       "source": "NVD CVE API",
-      "url": "https://nvd.nist.gov/developers/vulnerabilities",
-      "published": "2027-01-02",
-      "note": "The read operation timed out"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-8529",
+      "published": "2026-12-29T19:19:06.593",
+      "note": "A remote code execution vulnerability exists when Team Foundation Server (TFS) does not enable basic authorization on the communication between the TFS and Search services. Without basic authorization, an attacker could run certain commands on the Search service.\nThe security update addresses the vulnerability by ensuring that Team Foundation Server enables basic authorization."
+    },
+    {
+      "title": "CVE-2019-0813: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-0813",
+      "published": "2026-12-29T18:49:08.717",
+      "note": "An elevation of privilege vulnerability exists when Windows Admin Center improperly impersonates operations in certain situations, aka 'Windows Admin Center Elevation of Privilege Vulnerability'."
+    },
+    {
+      "title": "CVE-2020-15175: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "published": "2026-12-30T05:19:33.273",
+      "note": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue "
+    },
+    {
+      "title": "CVE-2022-37454: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-37454",
+      "published": "2026-12-28T21:18:05.493",
+      "note": "The Keccak XKCP SHA-3 reference implementation before fdc6fef has an integer overflow and resultant buffer overflow that allows attackers to execute arbitrary code or eliminate expected cryptographic properties. This occurs in the sponge function interface."
+    },
+    {
+      "title": "CVE-2022-25890: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-25890",
+      "published": "2026-12-29T21:18:33.573",
+      "note": "All versions of the package wifey are vulnerable to Command Injection via the connect() function due to improper input sanitization."
+    },
+    {
+      "title": "CVE-2023-26114: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-26114",
+      "published": "2026-12-29T21:18:34.147",
+      "note": "Versions of the package code-server before 4.10.1 are vulnerable to Missing Origin Validation in WebSockets handshakes. Exploiting this vulnerability can allow an adversary in specific scenarios to access data from and connect to the code-server instance."
+    },
+    {
+      "title": "CVE-2024-3596: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3596",
+      "published": "2026-12-30T21:18:08.230",
+      "note": "RADIUS Protocol under RFC 2865 is susceptible to forgery attacks by a local attacker who can modify any valid Response (Access-Accept, Access-Reject, or Access-Challenge) to any other response using a chosen-prefix collision attack against MD5 Response Authenticator signature."
+    },
+    {
+      "title": "CVE-2025-40604: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-40604",
+      "published": "2026-12-28T18:24:50.200",
+      "note": "Download of Code Without Integrity Check Vulnerability in the SonicWall Email Security appliance loads root filesystem images without verifying signatures, allowing attackers with VMDK or datastore access to modify system files and gain persistent arbitrary code execution."
+    },
+    {
+      "title": "CVE-2026-22855: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22855",
+      "published": "2026-12-29T15:18:24.017",
+      "note": "FreeRDP is a free implementation of the Remote Desktop Protocol. Prior to 3.20.1, a heap out-of-bounds read occurs in the smartcard SetAttrib path when cbAttrLen does not match the actual NDR buffer length. This vulnerability is fixed in 3.20.1."
+    },
+    {
+      "title": "CVE-2026-22857: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22857",
+      "published": "2026-12-29T15:18:24.390",
+      "note": "FreeRDP is a free implementation of the Remote Desktop Protocol. Prior to 3.20.1, a heap use-after-free occurs in irp_thread_func because the IRP is freed by irp->Complete() and then accessed again on the error path. This vulnerability is fixed in 3.20.1."
+    },
+    {
+      "title": "CVE-2026-25234: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25234",
+      "published": "2026-12-29T16:20:26.787",
+      "note": "PEAR is a framework and distribution system for reusable PHP components. Prior to version 1.33.0, a SQL injection vulnerability in category deletion can allow an attacker with access to the category manager workflow to inject SQL via a category id. This issue has been patched in version 1.33.0."
+    },
+    {
+      "title": "CVE-2026-25236: recently changed critical CVE",
+      "type": "critical vulnerability / hack risk",
+      "source": "NVD CVE API",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25236",
+      "published": "2026-12-29T16:20:26.960",
+      "note": "PEAR is a framework and distribution system for reusable PHP components. Prior to version 1.33.0, a SQL injection risk exists in karma queries due to unsafe literal substitution for an IN (...) list. This issue has been patched in version 1.33.0."
     },
     {
       "title": "Vail Resorts",
